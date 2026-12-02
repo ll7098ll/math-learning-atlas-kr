@@ -182,6 +182,8 @@ def apply(analyses,inventory,relations):
    if rev.get('summary'):
     a['idea'] = rev['summary']
     a['lead'] = rev['summary']
+   if rev.get('readingExample'):
+    a['readingExample'] = rev['readingExample']
    edits = rev.get('diagnostics', [])
    if edits:
     assert len(edits) == len(a['probeObjects']), code

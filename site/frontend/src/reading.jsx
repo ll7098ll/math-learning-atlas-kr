@@ -1,5 +1,5 @@
 import { focusOutlineTarget } from "../compat/modules/section-outline.mjs";
-import React, { useLayoutEffect, useState, useSyncExternalStore } from "react";
+import React, { useLayoutEffect, useRef, useState, useSyncExternalStore } from "react";
 import { ArrowLeft, ArrowLeftRight, ArrowRight, BookOpen, ChevronDown, ChevronRight, GitCompareArrows, Network, Printer } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { bandOf, oldRoute, overviewRoute, route, scopeId, selection, standardRoute, unique } from "./curriculum";
@@ -152,41 +152,48 @@ function jumpToPanel(id) {
   focusOutlineTarget(heading, document.querySelector(".journey-page > .reading-jumps"));
 }
 
-function manuscriptProbe(analysis) {
+function manuscriptProbes(analysis) {
   const paired = (item) => item?.question && item.expected;
-  const structured = analysis?.probeObjects?.find(paired) || analysis?.revision?.diagnostics?.find(paired);
-  if (structured) return structured;
-  const row = analysis?.probes?.find((item) => Array.isArray(item) && item[0] && item[1]);
-  return row && { question: row[0], expected: row[1], interpretation: row[2], followup: row[3] };
+  const structured = analysis?.probeObjects || analysis?.revision?.diagnostics;
+  if (structured?.some(paired)) return structured.filter(paired);
+  return (analysis?.probes || []).filter((row) => Array.isArray(row) && row[0] && row[1])
+    .map(([question, expected, interpretation, followup]) => ({ question, expected, interpretation, followup }));
 }
 
-function ManuscriptTask({ analysis, probe, code, scope }) {
+function ManuscriptTask({ analysis, probes, code, scope }) {
+  const [probe, ...moreProbes] = probes;
   const task = analysis.revision?.task || analysis.task;
   const paragraphs = task?.split(/\n\s*\n/).filter(Boolean) || [];
   const observations = analysis.stepObjects?.filter((item) => item.observable) || [];
   const observation = observations[0]?.observable;
-  const conditions = analysis.revision?.conditions || [];
-  return <>
-    <div className="task-prompt manuscript-task">
-      {task && <h3>대표 과제</h3>}
-      {paragraphs.length > 0 && <p>{paragraphs[0]}</p>}
-      {conditions.length > 0 && <details className="task-conditions">
-        <summary>이 과제의 적용 조건</summary>
-        <ul>{conditions.map((text, index) => <li key={index}>{text}</li>)}</ul>
-      </details>}
+  const example = analysis.readingExample;
+  const conditions = example?.conditions || analysis.revision?.conditions || [];
+  const solution = example?.solution || analysis.revision?.taskSolution;
+  const taskContext = paragraphs.length > 0 && <details className="reading-disclosure task-context print-reading-details">
+    <summary>대표 과제 상황</summary>
+    <div className="reading-disclosure-body">
+      {paragraphs.map((paragraph, index) => <p key={index}>{paragraph}</p>)}
     </div>
+  </details>;
+  return <>
     {probe ? <div className="task-observation">
       <div><h3>학생에게 물어볼 질문</h3><p>{probe.question}</p></div>
+      {taskContext}
       <div><h3>답에서 살펴볼 점</h3><p>{probe.expected}</p></div>
       {probe.followup && <div><h3>후속 확인</h3><p>{probe.followup}</p></div>}
-    </div> : observation && <div className="task-observation"><div><h4>학생이 할 수 있는지 확인할 것</h4><p>{observation}</p></div></div>}
+    </div> : <>{taskContext}{observation && <div className="task-observation"><div><h3>학생이 할 수 있는지 확인할 것</h3><p>{observation}</p></div></div>}</>}
     <p className="task-review">{analysis.validated ? "학생 반응을 확인한 기록 있음" : "학생 반응은 아직 확인하지 않음"}</p>
-    <details className="reading-disclosure">
-      <summary>예시 풀이와 답의 해석</summary>
+    <details className="reading-disclosure print-reading-details">
+      <summary>{example?.methods?.length > 1 ? "두 풀이 방법과 적용 조건" : "예시 풀이와 답의 해석"}</summary>
       <div className="reading-disclosure-body">
-        {paragraphs.slice(1).map((paragraph, index) => <p key={index}>{paragraph}</p>)}
         {probe?.interpretation && <><h4>답의 가능한 해석</h4><p>{probe.interpretation}</p></>}
-        {analysis.revision?.taskSolution && <><h4>예시 풀이</h4><p>{analysis.revision.taskSolution}</p></>}
+        {solution && <><h4>예시 풀이</h4><p>{solution}</p></>}
+        {conditions.length > 0 && <><h4>이 과제의 적용 조건</h4>
+          <ul>{conditions.map((condition, index) => <li key={index}>{condition}</li>)}</ul>
+        </>}
+        {example?.methods?.map(({ title, explanation, condition }) => <section className="reading-method" key={title}>
+          <h4>{title}</h4><p>{explanation}</p><p><strong>이 풀이에서 확인할 조건</strong> {condition}</p>
+        </section>)}
         {observations.length > 0 && <><h4>사고 요소와 관찰할 수행</h4>
           <dl className="reading-observables">{observations.map((item, index) => <div key={index}>
             <dt>{item.label}</dt><dd>{item.observable}</dd>
@@ -195,6 +202,8 @@ function ManuscriptTask({ analysis, probe, code, scope }) {
         <a className="text-link" href={oldRoute("standard", { code, scope, section: "task" })}>예시 과제 해설 모두 보기</a>
       </div>
     </details>
+    {moreProbes.length > 0 && <a id={`more-probes-${code}`} className="text-link additional-probes"
+      href={oldRoute("standard", { code, scope, section: "diagnosis" })}>다른 진단 질문 {moreProbes.length}개 보기 <ArrowRight size={16} aria-hidden="true" /></a>}
   </>;
 }
 
@@ -203,8 +212,8 @@ function TaskReading({ data, analysis, request, analysisRequest, scope, code, pa
   const requestedRoute = params.get("taskRoute");
   const cases = (data?.cases || []).filter((item) => item.standard === code);
   const activeCases = cases.filter((item) => !item.superseded_by_case_ids?.length);
-  const probe = manuscriptProbe(analysis);
-  const hasManuscript = !!(analysis?.revision?.task || analysis?.task || probe);
+  const probes = manuscriptProbes(analysis);
+  const hasManuscript = !!(analysis?.revision?.task || analysis?.task || probes.length);
   const explicit = !!(requestedCase || requestedRoute || (analysis && !hasManuscript));
   const task = requestedCase ? cases.find((item) => item.id === requestedCase)
     : requestedRoute ? activeCases.find((item) => item.routes.some((r) => r.id === requestedRoute)) : activeCases[0];
@@ -219,9 +228,10 @@ function TaskReading({ data, analysis, request, analysisRequest, scope, code, pa
     go(event.currentTarget.getAttribute("href"), { ...history.state, focusOnReturn: undefined });
   }
   const showTask = explicit && task && path;
+  const goals = new Map((data?.goal_analysis?.goals || []).map((goal) => [goal.id, goal.title]));
   return <section className="reading-block journey-task" id="task" aria-labelledby="task-title">
     <div className="reading-section-title"><h2 id="task-title" tabIndex={-1}>수업 질문</h2><span>자체 설계 과제</span></div>
-    {!explicit && (analysis ? <ManuscriptTask analysis={analysis} probe={probe} code={code} scope={scope} />
+    {!explicit && (analysis ? <ManuscriptTask analysis={analysis} probes={probes} code={code} scope={scope} />
       : <LoadState request={analysisRequest} label="대표 질문을 불러오고 있습니다…" />)}
     {showTask && <>
       <div className="task-prompt explicit-task">
@@ -242,12 +252,20 @@ function TaskReading({ data, analysis, request, analysisRequest, scope, code, pa
         <div><h3>답에서 살펴볼 점</h3><p>{path.diagnostic.expected}</p></div>
       </div>
       <p className="task-review">{task.review?.student_validated ? "학생 반응을 확인한 기록 있음" : "학생 반응은 아직 확인하지 않음"} · {task.review?.independent_review ? "독립 검토 기록 있음" : "아직 독립 검토를 거치지 않음"}</p>
-      <details className="reading-disclosure" key={task.id + path.id}>
+      <details className="reading-disclosure print-reading-details" key={task.id + path.id}>
         <summary>과제의 목표와 필요한 조건</summary>
         <div className="reading-disclosure-body">
           <h4>학생이 할 수 있는지 확인할 것</h4><p>{task.goal}</p>
           <h4>‘{path.title}’ 방법에서 함께 필요한 조건</h4>
-          <ul>{path.conditions.map((text, i) => <li key={i}>{text}</li>)}</ul>
+          <ul>{path.conditions.map((condition, i) => {
+            const source = path.condition_sources?.find(({ condition_index }) => condition_index === i);
+            const applies = (source?.applies_to_goal_ids || task.goal_ids || []).map((id) => goals.get(id));
+            return <li key={i}>{condition}
+              {source && applies.some(Boolean) && <p className="condition-goals">적용 목표 · {applies.filter(Boolean).join(" · ")}</p>}
+            </li>;
+          })}</ul>
+          <h4>풀이 순서</h4><ol>{path.steps.map((step, i) => <li key={i}>{step}</li>)}</ol>
+          <p>{path.result}</p>
         </div>
       </details>
       <a className="reading-next" id={"task-path-" + code} href={target}>풀이와 조건 모두 보기 <ArrowRight size={16} aria-hidden="true" /></a>
@@ -267,6 +285,27 @@ function TaskReading({ data, analysis, request, analysisRequest, scope, code, pa
   </section>;
 }
 export function Detail({ catalog, params, go, returnTo, onOpen }) {
+  const article = useRef(null);
+  useLayoutEffect(() => {
+    let opened = [];
+    function openForPrint() {
+      if (!opened.length) {
+        opened = Array.from(article.current?.querySelectorAll(".print-reading-details:not([open])") || []);
+        opened.forEach((details) => { details.open = true; });
+      }
+    }
+    function restoreAfterPrint() {
+      opened.forEach((details) => { details.open = false; });
+      opened = [];
+    }
+    window.addEventListener("beforeprint", openForPrint);
+    window.addEventListener("afterprint", restoreAfterPrint);
+    return () => {
+      window.removeEventListener("beforeprint", openForPrint);
+      window.removeEventListener("afterprint", restoreAfterPrint);
+      restoreAfterPrint();
+    };
+  }, []);
   const code = params.get("code");
   const s = catalog.standards.find((standard) => standard.code === code);
   const request = useContent(s && "standards/" + encodeURIComponent(s.code) + ".json", catalog.version);
@@ -317,7 +356,7 @@ export function Detail({ catalog, params, go, returnTo, onOpen }) {
     if (panel === id) jumpToPanel(id);
     else go(panelURL(id), { ...history.state, focusOnReturn: undefined });
   }
-  return <article className="site-width reading-page journey-page" key={code}>
+  return <article ref={article} className="site-width reading-page journey-page" key={code}>
     <nav className="journey-return" aria-label="탐색으로 돌아가기">
       <a className="atlas-return" href={back} onClick={(event) => returnTo(event, back)}><ArrowLeft size={16} aria-hidden="true" />{backLabel}</a>
       {from === "standard" && catalogReturn && <a className="text-link journey-catalog-return" href={catalogReturn}
@@ -334,9 +373,14 @@ export function Detail({ catalog, params, go, returnTo, onOpen }) {
         </nav>
       </div>
       <h1 tabIndex={-1} aria-describedby="journey-title-source">{s.title}</h1>
-      <a id={"map-" + code} className="standard-map-entry" href={oldRoute("network", { node: code, scope: "all" })}>
-        <Network size={18} aria-hidden="true" />이 기준의 연결 지도 열기 <ArrowRight size={16} aria-hidden="true" />
-      </a>
+      <div className="reading-entry-actions">
+        <a className="standard-map-entry question-entry" href={panelURL("task")} onClick={(event) => openPanel(event, "task")}>
+          수업 질문 바로 보기 <ArrowRight size={16} aria-hidden="true" />
+        </a>
+        <a id={"map-" + code} className="standard-map-entry" href={oldRoute("network", { node: code, scope: "all" })}>
+          <Network size={18} aria-hidden="true" />이 기준의 연결 지도 열기 <ArrowRight size={16} aria-hidden="true" />
+        </a>
+      </div>
       <p className="sr-only" id="journey-title-source">이 사이트에서 붙인 제목</p>
     </header>
     <SectionContents key={code} items={readingPanels} label="이 기준의 목차" hrefFor={panelURL} onJump={openPanel} />
@@ -351,7 +395,7 @@ export function Detail({ catalog, params, go, returnTo, onOpen }) {
       {analysis ? <>
         <p>{analysis.lead || analysis.idea}</p>
         {analysis.revision?.mathematicalMeaning && analysis.revision.mathematicalMeaning !== (analysis.lead || analysis.idea) &&
-          <details className="reading-disclosure">
+          <details className="reading-disclosure print-reading-details">
             <summary>수학적 의미와 성립 조건</summary>
             <div className="reading-disclosure-body">{analysis.revision.mathematicalMeaning.split(/\n\s*\n/).map((text, index) => <p key={index}>{text}</p>)}</div>
           </details>}

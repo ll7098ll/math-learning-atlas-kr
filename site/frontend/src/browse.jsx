@@ -242,11 +242,16 @@ function CurriculumStructure({ version, byCode, selected, query, fallback, onOpe
         <summary>{category}<span>{group.length}개</span></summary>
         <ul>{group.map((item) => {
           const scopes = officialScopes(item, byCode);
+          const task = item.representativeTask;
           return <li key={item.id}>
             <p className="row-location">{[item.subject, item.domain].filter(Boolean).join(" · ")}</p>
             <p className="official-text">{item.text}</p>
             <p className="small">교육과정에 제시된 학년군·과목　{scopes.join(" · ")}</p>
             <Pdf page={item.page}>교육과정 PDF {item.page}쪽</Pdf>
+            {item.mappingReason && <p className="small"><strong>이 자료에서 연결한 이유</strong> · {item.mappingReason}</p>}
+            {task && <p><a id={`structure-${item.id}-task`} className="text-link"
+              href={route("standard", { code: task.code, panel: "task", taskCase: task.id })}
+              onClick={(event) => onOpen(event, task.code)}>연결된 수업 과제 · {task.title}</a></p>}
             {item.linkedCodes.length > 0 && <details className="structure-links">
               <summary>이 사이트에서 연결한 성취기준 {item.linkedCodes.length}개</summary>
               <ul>{item.linkedCodes.map((code) => <li key={code}>

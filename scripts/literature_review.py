@@ -220,6 +220,10 @@ def empirical_note(claim):
  return (' 연구 비교의 범위: '+scope['sample_description']+' '+scope['inference_limit']) if scope else ''
 
 def notes_for(code,registry):
+ roles={'mathematical_explanation':'수학 설명',
+        'instructional_recommendation_with_evidence_scope':'수업 권고',
+        'empirical_result_with_scope':'연구 결과',
+        'related_theoretical_context':'이론 맥락'}
  out=[]
  for sid,source in registry['sources'].items():
   claims=[c for c in registry['claims'] if c['source_id']==sid and code in c['standard_codes']]
@@ -227,7 +231,7 @@ def notes_for(code,registry):
   b=source['display']
   out+=[f"### [{b['title']}]({b['url']})",'',source['scope_note'],'']
   for claim in claims:
-   out += [f"#### 근거 {claim['id']}", '',
+   out += [f"#### 근거 {claim['id']} · {roles[claim['role']]}", '',
            f"확인 위치 · {' · '.join(claim['locations'])}", '',
            f"{claim['support']}{rating_note(claim)}{empirical_note(claim)}", '',
            f"적용 범위 · {claim['does_not_establish']}", '']

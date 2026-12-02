@@ -58587,7 +58587,7 @@
       "support": "독립 이항모형의 참 모비율p와 관측 표본비율x/n을 구별한다. 표본비율의 표준오차√[p(1−p)/n]와 대입 추정값, 이산 표집분포와 정규근사도 구별한다.",
       "does_not_establish": "정규근사를 정확한 연속 분포라고 쓰지 않는다. 원문의 성공·실패>5 기준은 그 교재의 근사 점검 관례이며 모든 표집설계·경계 비율의 정확도를 보장하지 않는다. 이 절로 모평균의t절차까지 검토했다고 표시하지 않는다.",
       "target_snapshots": {
-        "revision:12실통03-03": "3cbcc83609a59f1bb684bf1431ef0a52f755dc7cffe994205c6abdff5f210e5e",
+        "revision:12실통03-03": "c9f2eee9b4f0febc952d34aa9c85ecc54c5e75e710ffb25c2435eeb22d8c0734",
         "revision:12확통03-06": "2073398d65705f8f4562460a9e4815476048b15dbfb2c4cae16949ce52dd01d3"
       },
       "standard_codes": [
@@ -58607,7 +58607,7 @@
       "support": "신뢰수준은 같은 표집·구간 생성 절차를 반복했을 때 고정된 모비율을 포함하는 비율로 설명한다. 모비율의 구간과 개별 응답의 비율, 한 번 얻은 구간에 대한 사후확률을 구별한다.",
       "does_not_establish": "작은 유한 반복에서 포함 비율이 반드시95%일 필요는 없다. 근사 구간의 실제 포함률은 조건과 방법에 따라 달라진다. 이 절은 모비율의 예이며 모평균 구간의 분포·조건을 대신 검증하지 않는다.",
       "target_snapshots": {
-        "revision:12실통03-03": "3cbcc83609a59f1bb684bf1431ef0a52f755dc7cffe994205c6abdff5f210e5e",
+        "revision:12실통03-03": "c9f2eee9b4f0febc952d34aa9c85ecc54c5e75e710ffb25c2435eeb22d8c0734",
         "revision:12확통03-07": "ce18cfbc68e9b664732432a062b32c5119924395e5c35123d98ab6507115f1cb"
       },
       "standard_codes": [
@@ -58627,7 +58627,7 @@
       "support": "관측 비율과 방법이 조정한 비율을 구별하고 선택한 구간 방법을 보고한다. 관측 성공0의Wald 폭0을 확실성으로 읽지 않으며, plus-four의x+2·n+4는 실제 관측 네 건의 추가가 아니다.",
       "does_not_establish": "plus-four·다른 경계 처리 방법을 모든 표본의 정확한 해법이나 새 필수 계산법으로 추가하지 않는다. 교재의 모의실험 효과 서술을 자체 학생 활동의 효과로 사용하지 않는다. 자체 경계 예는 교사용 선택 확장이다.",
       "target_snapshots": {
-        "revision:12실통03-03": "3cbcc83609a59f1bb684bf1431ef0a52f755dc7cffe994205c6abdff5f210e5e"
+        "revision:12실통03-03": "c9f2eee9b4f0febc952d34aa9c85ecc54c5e75e710ffb25c2435eeb22d8c0734"
       },
       "standard_codes": [
         "12실통03-03"
@@ -58667,7 +58667,7 @@
       "support": "실제 귀무가설의 참/거짓과 데이터에 따른 기각/기각하지 않음을 네 조합으로 구별한다. 제1종 오류는 참인 귀무가설의 기각이고 제2종 오류는 거짓인 귀무가설을 기각하지 않는 것이다.",
       "does_not_establish": "기각하지 않음을 귀무가설의 증명으로 바꾸지 않는다. 어느 오류가 더 심각한지는 주어진 비용과 맥락에 달려 있으며 오류 이름만으로 순위를 정하지 않는다.",
       "target_snapshots": {
-        "revision:12실통03-04": "ac578a3d5033c1e3e4185a059286c3d45ace6385c597ad907bb6af76e0e9d9c9"
+        "revision:12실통03-04": "a97d21ac3995843800611d717316e2abe06925affc07fad52bcf82b1d9c111a1"
       },
       "standard_codes": [
         "12실통03-04"
@@ -58685,7 +58685,7 @@
       "support": "α는 참 귀무모형 아래의 기각 확률이고β는 특정 대립 모형 아래의 비기각 확률이다. 같은 대립 모형의 검정력은1−β이며α만으로β나검정력이 정해지지 않는다.",
       "does_not_establish": "α·β를 조건을 뒤집은 확률이나p값으로 읽지 않는다. β는 복합 대립가설 전체에 하나로 고정된 수가 아니다. 자체 이항 예는 정의를 확인하는 선택 확장이며 교육과정에 검정력 이론 전개를 필수화하지 않는다.",
       "target_snapshots": {
-        "revision:12실통03-04": "ac578a3d5033c1e3e4185a059286c3d45ace6385c597ad907bb6af76e0e9d9c9"
+        "revision:12실통03-04": "a97d21ac3995843800611d717316e2abe06925affc07fad52bcf82b1d9c111a1"
       },
       "standard_codes": [
         "12실통03-04"
@@ -58706,7 +58706,7 @@
       "target_snapshots": {
         "revision:12실통01-01": "7808481cba003549320413ef427f9d33b2b04d3a2b31b63cd792f9da850c0cf4",
         "revision:12실통01-02": "86d215d711b24aedef3db4eebdcb37f63c78e9b006948ce81ed7805d193fd8b2",
-        "revision:12실통03-04": "ac578a3d5033c1e3e4185a059286c3d45ace6385c597ad907bb6af76e0e9d9c9"
+        "revision:12실통03-04": "a97d21ac3995843800611d717316e2abe06925affc07fad52bcf82b1d9c111a1"
       },
       "standard_codes": [
         "12실통01-01",
@@ -58728,7 +58728,7 @@
       "support": "정답·오답 풀이를 명확히 표시하고 최초로 해 보존이 깨지는 단계·그 이유·원식 대입을 설명하도록 하는 자체 설계에 참고한다.",
       "does_not_establish": "권고1은 Minimal이다. 비교 처치·짧은 개입·일반화 한계가 있으며 현재 가역 변형 진단의 정확도나 특정 오류의 원인·학생 효과를 입증하지 않는다.",
       "target_snapshots": {
-        "revision:9수02-03": "2b60641d6b5d657d7df46654c8c198e1a3c23aa1f13a193d4c4edf80a57d5a6c"
+        "revision:9수02-03": "072ab7731be80259fd7e5b1f639a53acc9a267e85556a83df65c2636ca391907"
       },
       "standard_codes": [
         "9수02-03"
@@ -58911,7 +58911,7 @@
       "support": "작은 수의 모임에서 일대일 대응·마지막 수와 전체 개수·재배치 뒤 개수를 구별해 관찰하는 자체 활동 설계에 참고한다.",
       "does_not_establish": "권고1은 Moderate이지만 특정 발달 경로의 직접 비교 근거는 없다고 명시한다. 가이드의 3–6세·작은 수 활동을 한국 초등 0~100 전체나 모든 학생의 유일한 필수 순서·현재 진단 정확도의 근거로 확대하지 않는다.",
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f"
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4"
       },
       "standard_codes": [
         "2수01-01"
@@ -59089,7 +59089,7 @@
       "support": "최초 반응·수행 방법·주어진 도움·재관찰을 기록해 다음 활동의 수량·자료·질문을 조정하는 관찰 절차의 설계에 참고한다.",
       "does_not_establish": "권고3은 Minimal이며 관찰·평가 요소의 고유 효과를 다른 수업 요소와 분리하지 못했다. 원문의 예시 체크리스트나 현재 기록 양식을 표준화된 인지 단계 검사·현재 학생 자료·자체 수업 효과 검증으로 사용하지 않는다.",
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f",
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4",
         "revision:2수01-04": "8bafe85ccccd50f0d08914c4f3c6cf5b2ad7cb444acd8d43cbff7cef8170668f"
       },
       "standard_codes": [
@@ -59378,7 +59378,7 @@
       "support": "사고·활동·목표를 함께 보되 최초 반응과 도움 후 반응,여러 수행을 구별하는 자체 관찰 설계에 참고한다.",
       "does_not_establish": "수준은 절대적 단계가 아니며 연령·하위 경로의 변이를 유지한다. 한 응답·이름·교사 도움 뒤 성공을 현재 한국 학생의 인지 단계·보편적 필수 순서·검사 점수로 바꾸지 않는다.",
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f",
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4",
         "revision:2수03-10": "7712d6f8841275756bd5d4c1c64926184b91017474ce0ff5155642201aee4a03",
         "revision:4수01-09": "0721b7aa9dc022193d6b4f99b5ab450642acc514a9767e035f558ffd063bbb0a"
       },
@@ -59402,7 +59402,7 @@
       "support": "수 이름 암송·대상과의 일대일 대응·마지막 수의 기수 의미·요청한 개수 만들기를 구별하는 발문에 참고한다.",
       "does_not_establish": "작은 수량의 활동은 현행0~100 목표 전체의 숙달 증거가 아니다. 함께 센 답과 독립적인 답을 구별하고 운동·말하기 제약을 수량 결손으로 단정하지 않는다.",
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f"
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4"
       },
       "standard_codes": [
         "2수01-01"
@@ -59465,7 +59465,7 @@
       "does_not_establish": "단위 조각 수만 맞거나 수치가 우연히 같아도 올바른 측정이라 판단하지 않는다. 실제 길이·단위가 달라질 조건과 도움을 기록하고 원문의 활동 효과를 현재 학생에게 부여하지 않는다.",
       "target_snapshots": {
         "revision:2수03-10": "7712d6f8841275756bd5d4c1c64926184b91017474ce0ff5155642201aee4a03",
-        "revision:2수03-12": "a2804e848cf0f43a457d201e3e295883ab97a22bd3b96406d8856cfa43e022ff"
+        "revision:2수03-12": "4a570a83e96839a0c227b07bd9fd0c2910ecb728df9584ebbc78534bb150e0b1"
       },
       "standard_codes": [
         "2수03-10",
@@ -59511,7 +59511,7 @@
       "support": "자료의 실제 상태·비교 기준·격차의 단위를 구별하고 미응답·도구·시간의 문제를 수학적 결손으로 단정하지 않는 자체 발문에 참고한다.",
       "does_not_establish": "교재의 설계 사례는 현재 학생 자료나 수업 효과 검증이 아니다. 비율 차와 상대 증가율을 구별하며 같은 집단·정의·분모의 비교인지 확인한다.",
       "target_snapshots": {
-        "revision:6수02-03": "47c633d30db616488dee14201004ab49e147513b767a96f1b20527b5dc0635dc",
+        "revision:6수02-03": "38f69dbd33745f7ea264462188d00116e24458e3b448b633694e79355c37d782",
         "revision:6수04-03": "291fffb570dc7b259f5eea962eb4f39866fdf3fbab458734f06b98bf619b1112",
         "initial:6수02-03": "ce2263072e95f4a8e95153ab5f624470eddcd67c0338126035e3f41497296f40"
       },
@@ -59778,7 +59778,7 @@
         "12실통03-04"
       ],
       "target_snapshots": {
-        "revision:12실통03-04": "ac578a3d5033c1e3e4185a059286c3d45ace6385c597ad907bb6af76e0e9d9c9"
+        "revision:12실통03-04": "a97d21ac3995843800611d717316e2abe06925affc07fad52bcf82b1d9c111a1"
       },
       "independent_review": false,
       "student_validated": false
@@ -59798,8 +59798,8 @@
         "12실통03-03"
       ],
       "target_snapshots": {
-        "revision:12실통03-02": "8c0131199740e6b3490dabf9e5def8c8610ef818c12bc655816e75b90db39a0a",
-        "revision:12실통03-03": "3cbcc83609a59f1bb684bf1431ef0a52f755dc7cffe994205c6abdff5f210e5e"
+        "revision:12실통03-02": "11cddbbe873ab2475217777438d8fc7cc818475d3419d9141db67bded2b63655",
+        "revision:12실통03-03": "c9f2eee9b4f0febc952d34aa9c85ecc54c5e75e710ffb25c2435eeb22d8c0734"
       },
       "independent_review": false,
       "student_validated": false
@@ -59895,7 +59895,7 @@
       "support": "실물·그림·말과 수·연산 기호를 같은 수량 관계에 대응하고,여러 표현과 열린 질문으로 설명을 관찰하는 자체 설계에 참고한다.",
       "does_not_establish": "권고4는 Minimal이다. 다요소 개입의 결과를 특정 발문·그림·기호 활동만의 인과 효과로 귀속하지 않는다. 언어 산출이나 그림 표현의 어려움을 수량 개념 부재와 동일시하지 않고 현재 한국 초등 발문의 진단 정확도·번역 동등성을 입증했다고 하지 않는다.",
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f",
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4",
         "revision:2수01-04": "8bafe85ccccd50f0d08914c4f3c6cf5b2ad7cb444acd8d43cbff7cef8170668f",
         "revision:2수01-05": "df5f092a08749ddf222fe7e3290c5cba1c89333658bf98d8be6646ffa5291eae"
       },
@@ -59927,7 +59927,7 @@
       "support": "목표에 맞는 놀이·일상 활동에서 수량·수 이름·일대일 대응을 개인별로 관찰하고 다음 활동을 조정하는 설계에 참고한다.",
       "does_not_establish": "권고5는 Minimal이다. 특정 숫자판 연구를 모든 놀이·모든 수학 영역의 효과나 고정된 일일 수업 시간의 처방으로 확대하지 않는다. 승패·참여 시간·집단 수행으로 개인 숙달을 판정하지 않으며 현재 학생 효과나 필수 선수 순서의 검증으로 쓰지 않는다.",
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f"
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4"
       },
       "standard_codes": [
         "2수01-01"
@@ -60104,7 +60104,7 @@
         "2수01-03"
       ],
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f",
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4",
         "revision:2수01-03": "345d1a1ce826e53cdebf39da89662eea35200139b8d62a2a94dacec15da7d981"
       },
       "independent_review": false,
@@ -60283,7 +60283,7 @@
         "2수01-10"
       ],
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f",
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4",
         "revision:2수01-04": "8bafe85ccccd50f0d08914c4f3c6cf5b2ad7cb444acd8d43cbff7cef8170668f",
         "revision:2수01-10": "0b93d6f8630d674a75a74980d8460f70646a4263bbca15f47c22322c9afaef1d"
       },
@@ -60389,7 +60389,7 @@
         "2수01-06"
       ],
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f",
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4",
         "revision:2수01-06": "0c991bf9f2e558ee6b7237c2904e5fc204974f84057eb636f2569ddb199ee42c"
       },
       "independent_review": false,
@@ -60803,7 +60803,7 @@
       "target_snapshots": {
         "revision:2수03-06": "ba20c340a68dff1831f3649492a00f19bfe03481102436d6e3056bf8532968ca",
         "revision:2수03-10": "7712d6f8841275756bd5d4c1c64926184b91017474ce0ff5155642201aee4a03",
-        "revision:2수03-12": "a2804e848cf0f43a457d201e3e295883ab97a22bd3b96406d8856cfa43e022ff",
+        "revision:2수03-12": "4a570a83e96839a0c227b07bd9fd0c2910ecb728df9584ebbc78534bb150e0b1",
         "revision:2수03-13": "83adf28697b6af5eae56a0a60042f9c7631a34388732db477e25f5039861e4b7"
       },
       "independent_review": false,
@@ -60826,7 +60826,7 @@
         "2수03-06"
       ],
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f",
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4",
         "revision:2수03-06": "ba20c340a68dff1831f3649492a00f19bfe03481102436d6e3056bf8532968ca"
       },
       "independent_review": false,
@@ -60923,7 +60923,7 @@
       "does_not_establish": "그림의 외곽 칸 수를 지정 선분의 단위 수로 사용하려면 끝을 확인해야 한다. 도면으로 실물 인쇄 치수, 실제 거리, 요금 또는 학생 수행을 확정하지 않는다.",
       "target_snapshots": {
         "revision:2수03-10": "7712d6f8841275756bd5d4c1c64926184b91017474ce0ff5155642201aee4a03",
-        "revision:2수03-12": "a2804e848cf0f43a457d201e3e295883ab97a22bd3b96406d8856cfa43e022ff",
+        "revision:2수03-12": "4a570a83e96839a0c227b07bd9fd0c2910ecb728df9584ebbc78534bb150e0b1",
         "revision:2수03-13": "83adf28697b6af5eae56a0a60042f9c7631a34388732db477e25f5039861e4b7"
       },
       "independent_review": false,
@@ -60989,7 +60989,7 @@
       "support": "수말의 순서, 물건이나 동작마다 한 번씩 세기, 마지막 수가 뜻하는 전체, 자리마다 하나씩 배정하는 대응을 따로 관찰한다.",
       "does_not_establish": "마지막 수가 맞거나 동작을 따라 했다는 이유만으로 세기 절차와 수의 크기 비교를 모두 이해했다고 판단하지 않는다.",
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f",
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4",
         "revision:2수01-03": "345d1a1ce826e53cdebf39da89662eea35200139b8d62a2a94dacec15da7d981"
       },
       "independent_review": false,
@@ -61145,7 +61145,7 @@
       "support": "수말의 순서, 시작 수와 끝 수, 한 번 이동하거나 제거할 때 바뀌는 수를 각각 명시한다. 0에서 멈추는 절차와 1에서 멈추는 절차를 구별한다.",
       "does_not_establish": "함께 수를 말하거나 동작을 따라 한 사실만으로 0의 뜻, 전체 개수 또는 독립적인 순서 이해를 판정하지 않는다.",
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f",
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4",
         "revision:2수01-03": "345d1a1ce826e53cdebf39da89662eea35200139b8d62a2a94dacec15da7d981"
       },
       "independent_review": false,
@@ -61178,7 +61178,7 @@
       "support": "수 카드가 지정한 수량, 물건을 한 번씩 짚기, 전체를 말하기, 그 수만큼 따로 모으고 검산하기를 구별한다. 서로 다른 부분을 합친 모임에서도 부분 수와 전체 수를 확인한다. 주문 5와 점 1개를 연결한 지시는 점 5개를 세는 예와 충돌한다.",
       "does_not_establish": "정답 뒤 도움을 받거나 일대일로 채워 얻은 결과를 처음부터 주어진 수만큼 만들어 멈춘 수행으로 기록하지 않는다.",
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f",
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4",
         "revision:2수01-04": "8bafe85ccccd50f0d08914c4f3c6cf5b2ad7cb444acd8d43cbff7cef8170668f"
       },
       "independent_review": false,
@@ -61293,7 +61293,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f",
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4",
         "revision:2수01-02": "4528a7d149a4286f7fa5f58b467a254dbe4acac3d3e91ce5448456736541251f",
         "revision:2수01-04": "8bafe85ccccd50f0d08914c4f3c6cf5b2ad7cb444acd8d43cbff7cef8170668f"
       }
@@ -61345,7 +61345,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f",
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4",
         "revision:2수04-01": "86531939205487508e89f25c8ae6cf7c44d5bca78773d6be4ad6f2e16c4c0ad5"
       }
     },
@@ -61887,7 +61887,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f",
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4",
         "revision:2수01-02": "4528a7d149a4286f7fa5f58b467a254dbe4acac3d3e91ce5448456736541251f",
         "revision:2수01-04": "8bafe85ccccd50f0d08914c4f3c6cf5b2ad7cb444acd8d43cbff7cef8170668f"
       }
@@ -61912,7 +61912,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f",
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4",
         "revision:2수01-10": "0b93d6f8630d674a75a74980d8460f70646a4263bbca15f47c22322c9afaef1d",
         "revision:2수01-11": "6d11511eaf7f8ffc96f4e2b2f021d601e4a209aace29542c22e02535ae5cb2d5"
       }
@@ -61953,7 +61953,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f",
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4",
         "revision:2수01-03": "345d1a1ce826e53cdebf39da89662eea35200139b8d62a2a94dacec15da7d981",
         "revision:2수03-06": "ba20c340a68dff1831f3649492a00f19bfe03481102436d6e3056bf8532968ca"
       }
@@ -61989,7 +61989,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f",
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4",
         "revision:2수01-03": "345d1a1ce826e53cdebf39da89662eea35200139b8d62a2a94dacec15da7d981"
       }
     },
@@ -62053,7 +62053,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f",
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4",
         "revision:2수01-04": "8bafe85ccccd50f0d08914c4f3c6cf5b2ad7cb444acd8d43cbff7cef8170668f",
         "revision:2수01-10": "0b93d6f8630d674a75a74980d8460f70646a4263bbca15f47c22322c9afaef1d",
         "revision:2수01-11": "6d11511eaf7f8ffc96f4e2b2f021d601e4a209aace29542c22e02535ae5cb2d5"
@@ -62104,7 +62104,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f",
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4",
         "revision:2수01-03": "345d1a1ce826e53cdebf39da89662eea35200139b8d62a2a94dacec15da7d981"
       },
       "empirical_scope": {
@@ -62134,7 +62134,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f",
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4",
         "revision:2수01-03": "345d1a1ce826e53cdebf39da89662eea35200139b8d62a2a94dacec15da7d981",
         "revision:2수03-06": "ba20c340a68dff1831f3649492a00f19bfe03481102436d6e3056bf8532968ca"
       }
@@ -62179,7 +62179,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f",
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4",
         "revision:2수01-03": "345d1a1ce826e53cdebf39da89662eea35200139b8d62a2a94dacec15da7d981",
         "revision:2수01-06": "0c991bf9f2e558ee6b7237c2904e5fc204974f84057eb636f2569ddb199ee42c"
       }
@@ -62211,7 +62211,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f",
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4",
         "revision:2수01-03": "345d1a1ce826e53cdebf39da89662eea35200139b8d62a2a94dacec15da7d981",
         "revision:2수01-04": "8bafe85ccccd50f0d08914c4f3c6cf5b2ad7cb444acd8d43cbff7cef8170668f"
       }
@@ -62267,7 +62267,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f",
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4",
         "revision:2수01-03": "345d1a1ce826e53cdebf39da89662eea35200139b8d62a2a94dacec15da7d981"
       }
     },
@@ -62294,7 +62294,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f",
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4",
         "revision:2수01-04": "8bafe85ccccd50f0d08914c4f3c6cf5b2ad7cb444acd8d43cbff7cef8170668f"
       }
     },
@@ -62393,7 +62393,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f",
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4",
         "revision:2수01-04": "8bafe85ccccd50f0d08914c4f3c6cf5b2ad7cb444acd8d43cbff7cef8170668f",
         "revision:2수01-05": "df5f092a08749ddf222fe7e3290c5cba1c89333658bf98d8be6646ffa5291eae"
       },
@@ -62426,7 +62426,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f",
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4",
         "revision:2수01-04": "8bafe85ccccd50f0d08914c4f3c6cf5b2ad7cb444acd8d43cbff7cef8170668f",
         "revision:2수01-05": "df5f092a08749ddf222fe7e3290c5cba1c89333658bf98d8be6646ffa5291eae",
         "revision:2수01-07": "8154804f71f49931e5255f3dfc2ad9d5358cd9424e01835a23fa175c8386af8f"
@@ -62452,7 +62452,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f",
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4",
         "revision:2수01-03": "345d1a1ce826e53cdebf39da89662eea35200139b8d62a2a94dacec15da7d981"
       }
     },
@@ -62901,7 +62901,7 @@
       "student_validated": false,
       "target_snapshots": {
         "revision:6수02-02": "6144d1755f2499ffaca139f6c7f06e32e03b58d83c71fdc41a726ad7181d2334",
-        "revision:6수02-03": "47c633d30db616488dee14201004ab49e147513b767a96f1b20527b5dc0635dc",
+        "revision:6수02-03": "38f69dbd33745f7ea264462188d00116e24458e3b448b633694e79355c37d782",
         "revision:6수02-04": "3412732e05546031902e779f0ddeb051163661e8264757319a6a91bae6933d85"
       }
     },
@@ -62925,7 +62925,7 @@
       "student_validated": false,
       "target_snapshots": {
         "revision:4수01-09": "0721b7aa9dc022193d6b4f99b5ab450642acc514a9767e035f558ffd063bbb0a",
-        "revision:6수02-03": "47c633d30db616488dee14201004ab49e147513b767a96f1b20527b5dc0635dc",
+        "revision:6수02-03": "38f69dbd33745f7ea264462188d00116e24458e3b448b633694e79355c37d782",
         "revision:6수03-13": "60757c92a4f31c8858214593f214780d96a35a4ce42fbc6b82bf0e442d99afc6"
       }
     },
@@ -63030,7 +63030,7 @@
       "student_validated": false,
       "target_snapshots": {
         "revision:6수02-02": "6144d1755f2499ffaca139f6c7f06e32e03b58d83c71fdc41a726ad7181d2334",
-        "revision:6수02-03": "47c633d30db616488dee14201004ab49e147513b767a96f1b20527b5dc0635dc",
+        "revision:6수02-03": "38f69dbd33745f7ea264462188d00116e24458e3b448b633694e79355c37d782",
         "revision:6수02-04": "3412732e05546031902e779f0ddeb051163661e8264757319a6a91bae6933d85"
       }
     },
@@ -63056,7 +63056,7 @@
       "target_snapshots": {
         "revision:6수01-06": "29f3c4f3e237b37d936581f7190007c57f130fa585ffd27d50f24431fa04c292",
         "revision:6수01-12": "5212974b16d3cc10f0987cc55b69bb9c9123746e1f2ec62de6027f534063b9e2",
-        "revision:6수02-03": "47c633d30db616488dee14201004ab49e147513b767a96f1b20527b5dc0635dc"
+        "revision:6수02-03": "38f69dbd33745f7ea264462188d00116e24458e3b448b633694e79355c37d782"
       }
     },
     {
@@ -63083,7 +63083,7 @@
         "revision:4수01-10": "b07605b6a536af89e9a3873d094a52334d99036ba205af49ee9939856d023251",
         "revision:4수01-11": "3dd94a3fae9b81ecd3ed611d4bf491f1cbed9bc1535e005fb8e0386ae3cca717",
         "revision:6수01-12": "5212974b16d3cc10f0987cc55b69bb9c9123746e1f2ec62de6027f534063b9e2",
-        "revision:6수02-03": "47c633d30db616488dee14201004ab49e147513b767a96f1b20527b5dc0635dc"
+        "revision:6수02-03": "38f69dbd33745f7ea264462188d00116e24458e3b448b633694e79355c37d782"
       }
     },
     {
@@ -63106,7 +63106,7 @@
       "student_validated": false,
       "target_snapshots": {
         "revision:6수02-02": "6144d1755f2499ffaca139f6c7f06e32e03b58d83c71fdc41a726ad7181d2334",
-        "revision:6수02-03": "47c633d30db616488dee14201004ab49e147513b767a96f1b20527b5dc0635dc",
+        "revision:6수02-03": "38f69dbd33745f7ea264462188d00116e24458e3b448b633694e79355c37d782",
         "revision:6수02-04": "3412732e05546031902e779f0ddeb051163661e8264757319a6a91bae6933d85"
       }
     },
@@ -63780,7 +63780,7 @@
         "revision:4수01-09": "0721b7aa9dc022193d6b4f99b5ab450642acc514a9767e035f558ffd063bbb0a",
         "revision:4수03-11": "6afd71d98b8ed90624e220767fd397c2e2244d2d51ca8f181fdf454f7d4154cd",
         "revision:4수03-12": "84042e621163c81313a9a632738dbc6b8af7c0c6cd78975ad7512e24ccde490e",
-        "revision:6수03-14": "506af2d76d6f8aaa548feb6a616f4b2b9e7ec73280763c819214dfd0ecd8c0e3"
+        "revision:6수03-14": "da0a49b19ca427580318216b8a0f899157e529d9f663b8f77b4a10633f26cce4"
       }
     },
     {
@@ -64044,7 +64044,7 @@
       "target_snapshots": {
         "revision:4수01-09": "0721b7aa9dc022193d6b4f99b5ab450642acc514a9767e035f558ffd063bbb0a",
         "revision:4수03-12": "84042e621163c81313a9a632738dbc6b8af7c0c6cd78975ad7512e24ccde490e",
-        "revision:6수03-14": "506af2d76d6f8aaa548feb6a616f4b2b9e7ec73280763c819214dfd0ecd8c0e3"
+        "revision:6수03-14": "da0a49b19ca427580318216b8a0f899157e529d9f663b8f77b4a10633f26cce4"
       }
     },
     {
@@ -65033,7 +65033,7 @@
       "target_snapshots": {
         "revision:2수03-06": "ba20c340a68dff1831f3649492a00f19bfe03481102436d6e3056bf8532968ca",
         "revision:6수03-13": "60757c92a4f31c8858214593f214780d96a35a4ce42fbc6b82bf0e442d99afc6",
-        "revision:6수03-14": "506af2d76d6f8aaa548feb6a616f4b2b9e7ec73280763c819214dfd0ecd8c0e3"
+        "revision:6수03-14": "da0a49b19ca427580318216b8a0f899157e529d9f663b8f77b4a10633f26cce4"
       }
     },
     {
@@ -65147,7 +65147,7 @@
       "support": "권고 1의 근거 표 D.2에서는 일반 수리력과 기본 수 개념 등의 총점과 하위 기능을 나눠 읽는다. 가이드는 Clements 외(2011)의 기본 수 개념 총점에서 긍정 결과를 표시했으나 수의 합성 하위척도는 뚜렷한 효과로 분류하지 않았다.",
       "does_not_establish": "권고 1의 등급은 Moderate이다. 교육과정 묶음의 비교는 단일 발달 순서나 합성 활동만의 효과를 분리하지 못한다. D.2의 Positive는 통계적으로 유의하거나 0.25 표준편차 이상이라는 당시 기준이며 항상 유의하다는 뜻이 아니다.",
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f",
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4",
         "revision:2수01-04": "8bafe85ccccd50f0d08914c4f3c6cf5b2ad7cb444acd8d43cbff7cef8170668f",
         "revision:2수01-05": "df5f092a08749ddf222fe7e3290c5cba1c89333658bf98d8be6646ffa5291eae"
       },
@@ -65180,7 +65180,7 @@
       "support": "Curtis 외의 가이드 표는 성인이 추를 세어 전체 개수를 말해 준 조건을 비교한다. 실험 1의 합계는 35명이고, 무게 차이가 큰 문항과 작은 문항의 가이드 효과 방향이 서로 달랐다. 개수와 무게의 대응 조건을 확인하는 발문에 참고한다.",
       "does_not_establish": "두 문항 모두 가이드에서 통계적으로 유의하지 않다. WWC의 2022년 별도 검토도 실험 1에서 유의한 긍정 결과를 확인하지 않았다. 자체 봉투 과제의 효과나 무게 비교 전반을 검증한 자료는 아니다.",
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f",
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4",
         "revision:2수03-06": "ba20c340a68dff1831f3649492a00f19bfe03481102436d6e3056bf8532968ca"
       },
       "standard_codes": [
@@ -65269,7 +65269,7 @@
       "support": "Siegler와 Ramani의 실험 2는 수를 붙인 선형판과 색깔판을 비교했다. 수직선 위치 오차가 작아지는 것과 수의 순서를 더 자주 맞히는 것을 따로 측정했다. 수의 크기와 위치에 관한 학생 설명을 따로 확인하는 데 참고한다.",
       "does_not_establish": "가이드의 양의 효과는 오차가 커졌다는 뜻이 아니다. 36명의 두 조건 비교이며 놀이의 장기 효과, 다른 수 범위나 국내 활동으로의 전이는 확인하지 않았다.",
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f"
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4"
       },
       "standard_codes": [
         "2수01-01"
@@ -65299,7 +65299,7 @@
       "support": "D.6은 진행 관찰로 수업을 조정한 활동과 아이가 이미 아는 것에서 출발하는 활동을 구분한다. EPIC와 DLM은 둘 다 진행을 관찰했다. 같은 개수에서 배열을 바꿔 도움 전후의 셈 방법을 확인하는 기록에 참고한다.",
       "does_not_establish": "권고 3은 Minimal이다. 추가 수업 시간, 수업 내용, 비교군의 기존 관찰이 함께 달라 자체 발문이나 진행 관찰만의 효과를 분리할 수 없다.",
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f"
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4"
       },
       "standard_codes": [
         "2수01-01"
@@ -65331,7 +65331,7 @@
       "support": "Siegler의 원연구에서 한 집단은 실험자가 알려 준 답에 대해 실험자가 어떻게 판단했는지 직접 설명했다. 두 줄의 간격과 단추 수를 구별할 때 학생의 처음 판단과 정답을 들은 뒤의 이유 설명을 분리하는 데 참고한다.",
       "does_not_establish": "권고4는Minimal이다. 한 유아 수 보존 실험에서 설명 대상·피드백 순서·설명할 판단의 정오 여부가 함께 달랐다. 이 요소 각각의 효과, 이유를 듣기만 하는 방식이나 국내 과제 효과는 확인되지 않았다.",
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f"
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4"
       },
       "standard_codes": [
         "2수01-01"
@@ -65362,7 +65362,7 @@
       "support": "D.8은 숫자판과 색깔판, 선형·원형 숫자판과 별도 수 활동을 비교한 연구를 나누어 싣는다. 말의 이동, 판 없이 다음 수 찾기, 크기 비교를 별도 과제로 관찰하는 데 참고한다.",
       "does_not_establish": "권고 5는 Minimal이다. 결과는 비교군과 척도마다 다르며, 놀이를 포함한 전체 지도와 놀이만의 비교가 섞여 있다. 한 자리 수 활동으로 네 자리 수 전체나 매일 놀이의 효과를 판단하지 않는다.",
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f",
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4",
         "revision:2수01-03": "345d1a1ce826e53cdebf39da89662eea35200139b8d62a2a94dacec15da7d981"
       },
       "standard_codes": [
@@ -65571,7 +65571,7 @@
         "observational_variability_causal_effect_established": false
       },
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f"
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4"
       }
     },
     {
@@ -65602,7 +65602,7 @@
         "observational_variability_causal_effect_established": false
       },
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f"
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4"
       }
     },
     {
@@ -65639,7 +65639,7 @@
         "observational_variability_causal_effect_established": false
       },
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f",
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4",
         "revision:2수01-05": "df5f092a08749ddf222fe7e3290c5cba1c89333658bf98d8be6646ffa5291eae"
       }
     },
@@ -65669,7 +65669,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f",
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4",
         "revision:2수03-03": "87a2f31f5221187865413a40680f66fc8dfe2c57ac3c6559936686f35f9dd08e"
       }
     },
@@ -65700,7 +65700,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f",
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4",
         "revision:2수01-03": "345d1a1ce826e53cdebf39da89662eea35200139b8d62a2a94dacec15da7d981",
         "revision:2수03-03": "87a2f31f5221187865413a40680f66fc8dfe2c57ac3c6559936686f35f9dd08e"
       }
@@ -65732,7 +65732,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f",
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4",
         "revision:2수01-03": "345d1a1ce826e53cdebf39da89662eea35200139b8d62a2a94dacec15da7d981",
         "revision:2수01-04": "8bafe85ccccd50f0d08914c4f3c6cf5b2ad7cb444acd8d43cbff7cef8170668f",
         "revision:2수01-05": "df5f092a08749ddf222fe7e3290c5cba1c89333658bf98d8be6646ffa5291eae"
@@ -65831,7 +65831,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f",
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4",
         "revision:2수01-05": "df5f092a08749ddf222fe7e3290c5cba1c89333658bf98d8be6646ffa5291eae",
         "revision:2수03-03": "87a2f31f5221187865413a40680f66fc8dfe2c57ac3c6559936686f35f9dd08e"
       }
@@ -65865,7 +65865,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f",
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4",
         "revision:2수01-05": "df5f092a08749ddf222fe7e3290c5cba1c89333658bf98d8be6646ffa5291eae"
       }
     },
@@ -65959,7 +65959,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f",
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4",
         "revision:2수03-03": "87a2f31f5221187865413a40680f66fc8dfe2c57ac3c6559936686f35f9dd08e"
       }
     },
@@ -66060,7 +66060,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f",
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4",
         "revision:2수03-03": "87a2f31f5221187865413a40680f66fc8dfe2c57ac3c6559936686f35f9dd08e"
       }
     },
@@ -66083,7 +66083,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f",
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4",
         "revision:2수01-04": "8bafe85ccccd50f0d08914c4f3c6cf5b2ad7cb444acd8d43cbff7cef8170668f",
         "revision:2수01-05": "df5f092a08749ddf222fe7e3290c5cba1c89333658bf98d8be6646ffa5291eae",
         "revision:2수03-03": "87a2f31f5221187865413a40680f66fc8dfe2c57ac3c6559936686f35f9dd08e"
@@ -66147,7 +66147,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f",
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4",
         "revision:2수01-04": "8bafe85ccccd50f0d08914c4f3c6cf5b2ad7cb444acd8d43cbff7cef8170668f",
         "revision:2수01-05": "df5f092a08749ddf222fe7e3290c5cba1c89333658bf98d8be6646ffa5291eae",
         "revision:2수03-06": "ba20c340a68dff1831f3649492a00f19bfe03481102436d6e3056bf8532968ca"
@@ -66172,7 +66172,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f",
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4",
         "revision:2수01-04": "8bafe85ccccd50f0d08914c4f3c6cf5b2ad7cb444acd8d43cbff7cef8170668f",
         "revision:2수01-05": "df5f092a08749ddf222fe7e3290c5cba1c89333658bf98d8be6646ffa5291eae",
         "revision:2수03-03": "87a2f31f5221187865413a40680f66fc8dfe2c57ac3c6559936686f35f9dd08e"
@@ -66198,7 +66198,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f",
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4",
         "revision:2수01-04": "8bafe85ccccd50f0d08914c4f3c6cf5b2ad7cb444acd8d43cbff7cef8170668f",
         "revision:2수01-05": "df5f092a08749ddf222fe7e3290c5cba1c89333658bf98d8be6646ffa5291eae"
       }
@@ -66224,7 +66224,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f",
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4",
         "revision:2수01-05": "df5f092a08749ddf222fe7e3290c5cba1c89333658bf98d8be6646ffa5291eae",
         "revision:2수03-03": "87a2f31f5221187865413a40680f66fc8dfe2c57ac3c6559936686f35f9dd08e"
       },
@@ -66287,7 +66287,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f",
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4",
         "revision:2수01-05": "df5f092a08749ddf222fe7e3290c5cba1c89333658bf98d8be6646ffa5291eae"
       },
       "empirical_scope": {
@@ -66329,7 +66329,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f",
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4",
         "revision:2수01-05": "df5f092a08749ddf222fe7e3290c5cba1c89333658bf98d8be6646ffa5291eae",
         "revision:2수03-03": "87a2f31f5221187865413a40680f66fc8dfe2c57ac3c6559936686f35f9dd08e"
       }
@@ -66363,7 +66363,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f",
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4",
         "revision:2수01-05": "df5f092a08749ddf222fe7e3290c5cba1c89333658bf98d8be6646ffa5291eae",
         "revision:2수03-03": "87a2f31f5221187865413a40680f66fc8dfe2c57ac3c6559936686f35f9dd08e",
         "revision:2수03-06": "ba20c340a68dff1831f3649492a00f19bfe03481102436d6e3056bf8532968ca"
@@ -66749,7 +66749,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f",
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4",
         "revision:2수01-05": "df5f092a08749ddf222fe7e3290c5cba1c89333658bf98d8be6646ffa5291eae"
       }
     },
@@ -66874,7 +66874,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f",
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4",
         "revision:2수01-05": "df5f092a08749ddf222fe7e3290c5cba1c89333658bf98d8be6646ffa5291eae"
       }
     },
@@ -66908,7 +66908,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f",
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4",
         "revision:2수01-04": "8bafe85ccccd50f0d08914c4f3c6cf5b2ad7cb444acd8d43cbff7cef8170668f",
         "revision:2수01-05": "df5f092a08749ddf222fe7e3290c5cba1c89333658bf98d8be6646ffa5291eae"
       }
@@ -66971,7 +66971,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f",
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4",
         "revision:2수01-05": "df5f092a08749ddf222fe7e3290c5cba1c89333658bf98d8be6646ffa5291eae"
       }
     },
@@ -67003,7 +67003,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f",
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4",
         "revision:2수01-05": "df5f092a08749ddf222fe7e3290c5cba1c89333658bf98d8be6646ffa5291eae"
       }
     },
@@ -67034,7 +67034,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f",
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4",
         "revision:2수01-03": "345d1a1ce826e53cdebf39da89662eea35200139b8d62a2a94dacec15da7d981"
       }
     },
@@ -67103,7 +67103,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f"
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4"
       }
     },
     {
@@ -67145,7 +67145,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f",
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4",
         "revision:2수01-05": "df5f092a08749ddf222fe7e3290c5cba1c89333658bf98d8be6646ffa5291eae"
       }
     },
@@ -67181,7 +67181,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f"
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4"
       }
     },
     {
@@ -67225,7 +67225,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f",
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4",
         "revision:2수01-05": "df5f092a08749ddf222fe7e3290c5cba1c89333658bf98d8be6646ffa5291eae"
       }
     },
@@ -67259,7 +67259,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f"
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4"
       }
     },
     {
@@ -67289,7 +67289,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f",
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4",
         "revision:2수02-01": "cefb272e663202ecba900967f621b9b190d37f88be002690429766d96e593155",
         "revision:2수03-10": "7712d6f8841275756bd5d4c1c64926184b91017474ce0ff5155642201aee4a03"
       }
@@ -67351,7 +67351,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f"
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4"
       }
     },
     {
@@ -67383,7 +67383,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f"
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4"
       }
     },
     {
@@ -67413,7 +67413,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f"
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4"
       }
     },
     {
@@ -67446,7 +67446,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f"
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4"
       }
     },
     {
@@ -67460,7 +67460,7 @@
       "does_not_establish": "원문의 십분·백분 눈금 과제를 국내 저학년 요구로 추가하지 않는다. 전사본에서 도식 연결선을 판면으로 확인하지 않았다.",
       "target_snapshots": {
         "revision:2수03-10": "7712d6f8841275756bd5d4c1c64926184b91017474ce0ff5155642201aee4a03",
-        "revision:2수03-12": "a2804e848cf0f43a457d201e3e295883ab97a22bd3b96406d8856cfa43e022ff"
+        "revision:2수03-12": "4a570a83e96839a0c227b07bd9fd0c2910ecb728df9584ebbc78534bb150e0b1"
       },
       "standard_codes": [
         "2수03-10",
@@ -67649,7 +67649,7 @@
       "support": "두 비에서 비교량과 기준량을 같은 방향으로 맞추고, 같은 배를 곱할 때 비율이 보존되는 설명을 평가 항목으로 둔다.",
       "does_not_establish": "빈칸의 정답만으로 비율의 의미를 설명했다고 보지 않는다. 도구나 표기가 달라질 때 묻는 수량 관계도 다시 점검한다.",
       "target_snapshots": {
-        "revision:6수02-03": "47c633d30db616488dee14201004ab49e147513b767a96f1b20527b5dc0635dc",
+        "revision:6수02-03": "38f69dbd33745f7ea264462188d00116e24458e3b448b633694e79355c37d782",
         "revision:6수02-04": "3412732e05546031902e779f0ddeb051163661e8264757319a6a91bae6933d85"
       },
       "standard_codes": [
@@ -67688,7 +67688,7 @@
       "does_not_establish": "형성평가의 세 장면은 점수 하나로 합치지 않는다. 이 과제의 실제 학생 반응과 다른 맥락으로의 전이는 확인 전이다.",
       "target_snapshots": {
         "revision:2수03-10": "7712d6f8841275756bd5d4c1c64926184b91017474ce0ff5155642201aee4a03",
-        "revision:2수03-12": "a2804e848cf0f43a457d201e3e295883ab97a22bd3b96406d8856cfa43e022ff"
+        "revision:2수03-12": "4a570a83e96839a0c227b07bd9fd0c2910ecb728df9584ebbc78534bb150e0b1"
       },
       "standard_codes": [
         "2수03-10",
@@ -68044,7 +68044,7 @@
       "support": "완전제곱 풀이에서 양변을 다르게 바꾼 오류와 음의 제곱근을 빠뜨린 오류를 구별한다. 완성 예의 설명과 도움 없는 새 풀이를 따로 기록한다.",
       "does_not_establish": "권고1은 Minimal이다. 사례 비교는 안내 방식이며 오류 유형 하나로 학생의 사고 원인을 확정할 수 없다.",
       "target_snapshots": {
-        "revision:9수02-03": "2b60641d6b5d657d7df46654c8c198e1a3c23aa1f13a193d4c4edf80a57d5a6c",
+        "revision:9수02-03": "072ab7731be80259fd7e5b1f639a53acc9a267e85556a83df65c2636ca391907",
         "revision:9수02-20": "13d2aa2d14aa6dbd5af490b3d2daa361f997f5784a4b20d2d6f3f4a9c9f81003"
       },
       "independent_review": false,
@@ -68199,7 +68199,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:9수02-03": "2b60641d6b5d657d7df46654c8c198e1a3c23aa1f13a193d4c4edf80a57d5a6c",
+        "revision:9수02-03": "072ab7731be80259fd7e5b1f639a53acc9a267e85556a83df65c2636ca391907",
         "revision:9수02-04": "ddd02f8b73b73b80be3a60f7dca6a1713dbcbc364178bf05b217c9432cb247c9"
       }
     },
@@ -68295,7 +68295,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:9수02-03": "2b60641d6b5d657d7df46654c8c198e1a3c23aa1f13a193d4c4edf80a57d5a6c",
+        "revision:9수02-03": "072ab7731be80259fd7e5b1f639a53acc9a267e85556a83df65c2636ca391907",
         "revision:9수02-04": "ddd02f8b73b73b80be3a60f7dca6a1713dbcbc364178bf05b217c9432cb247c9"
       }
     },
@@ -68429,7 +68429,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:9수02-03": "2b60641d6b5d657d7df46654c8c198e1a3c23aa1f13a193d4c4edf80a57d5a6c",
+        "revision:9수02-03": "072ab7731be80259fd7e5b1f639a53acc9a267e85556a83df65c2636ca391907",
         "revision:9수02-04": "ddd02f8b73b73b80be3a60f7dca6a1713dbcbc364178bf05b217c9432cb247c9"
       }
     },
@@ -68512,7 +68512,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:9수02-03": "2b60641d6b5d657d7df46654c8c198e1a3c23aa1f13a193d4c4edf80a57d5a6c",
+        "revision:9수02-03": "072ab7731be80259fd7e5b1f639a53acc9a267e85556a83df65c2636ca391907",
         "revision:9수02-04": "ddd02f8b73b73b80be3a60f7dca6a1713dbcbc364178bf05b217c9432cb247c9"
       }
     },
@@ -68586,7 +68586,7 @@
       "support": "풀이의 선택 조건을 실제 수행으로 드러낸다. 양변에 같은 묶음이 나타나는지 먼저 확인하고, 선택한 풀이의 첫 변형이 해를 보존하는지 설명하게 한다.",
       "does_not_establish": "전개 풀이도 두 식에서 유효하다. 선택의 이유와 적용 범위를 관찰하며 이 예에 고정된 풀이 순서를 부여하지 않는다.",
       "target_snapshots": {
-        "revision:9수02-03": "2b60641d6b5d657d7df46654c8c198e1a3c23aa1f13a193d4c4edf80a57d5a6c",
+        "revision:9수02-03": "072ab7731be80259fd7e5b1f639a53acc9a267e85556a83df65c2636ca391907",
         "revision:9수02-04": "ddd02f8b73b73b80be3a60f7dca6a1713dbcbc364178bf05b217c9432cb247c9"
       },
       "standard_codes": [
@@ -68702,7 +68702,7 @@
       "support": "지도 거리와 대응하는 실제 거리의 방향과 단위를 먼저 정한다. 주어진 거리에 맞춰 단위량, 배, 비례식 중 어떤 풀이를 선택하는지 본다.",
       "does_not_establish": "원문의 축척 표기를 자체 문항의 수치로 가져오지 않는다. 축척이 일정한 지도 위 거리의 모형이며 실제 이동 경로는 별도다.",
       "target_snapshots": {
-        "revision:6수02-03": "47c633d30db616488dee14201004ab49e147513b767a96f1b20527b5dc0635dc",
+        "revision:6수02-03": "38f69dbd33745f7ea264462188d00116e24458e3b448b633694e79355c37d782",
         "revision:6수02-04": "3412732e05546031902e779f0ddeb051163661e8264757319a6a91bae6933d85"
       },
       "standard_codes": [
@@ -68920,7 +68920,7 @@
       "support": "비슷한 두 방정식에서 풀이를 독립적으로 선택했는지 보려면 첫 연산을 알려 준 시점과 범위를 따로 기록한다.",
       "does_not_establish": "연산을 알려 준 문항과 알려 주지 않은 문항에서 같은 수의 정답을 얻어도 풀이 선택의 근거는 다르게 해석한다.",
       "target_snapshots": {
-        "revision:9수02-03": "2b60641d6b5d657d7df46654c8c198e1a3c23aa1f13a193d4c4edf80a57d5a6c",
+        "revision:9수02-03": "072ab7731be80259fd7e5b1f639a53acc9a267e85556a83df65c2636ca391907",
         "revision:9수02-04": "ddd02f8b73b73b80be3a60f7dca6a1713dbcbc364178bf05b217c9432cb247c9"
       },
       "standard_codes": [
@@ -68981,7 +68981,7 @@
       "does_not_establish": "수치가 맞았다는 사실로 넓이 공식의 유도나 도형을 조작한 과정을 확인하지 않는다.",
       "target_snapshots": {
         "revision:6수03-13": "60757c92a4f31c8858214593f214780d96a35a4ce42fbc6b82bf0e442d99afc6",
-        "revision:6수03-14": "506af2d76d6f8aaa548feb6a616f4b2b9e7ec73280763c819214dfd0ecd8c0e3"
+        "revision:6수03-14": "da0a49b19ca427580318216b8a0f899157e529d9f663b8f77b4a10633f26cce4"
       },
       "standard_codes": [
         "6수03-13",
@@ -69061,7 +69061,7 @@
       "does_not_establish": "기호가 강조된 예를 알아본 결과만으로 모든 x에서 성립하는지, 특정 해에서만 성립하는지 설명했다고 판단하지 않는다.",
       "target_snapshots": {
         "revision:9수02-02": "45f6aac92cc0b88fbc08efc3a3d85cfb5242efa6d70ee51d3d4320fcf5f367c1",
-        "revision:9수02-03": "2b60641d6b5d657d7df46654c8c198e1a3c23aa1f13a193d4c4edf80a57d5a6c"
+        "revision:9수02-03": "072ab7731be80259fd7e5b1f639a53acc9a267e85556a83df65c2636ca391907"
       },
       "standard_codes": [
         "9수02-02",
@@ -69412,7 +69412,7 @@
       "support": "식의 변형에서 동치가 깨진 줄을 확인한다. 문항의 표현을 바꾸는 수정과 등식의 성질을 다시 다루는 수업 수정의 근거를 나눈다.",
       "does_not_establish": "오답 하나로 발문과 수업 중 무엇을 고쳐야 하는지 결정하지 않는다. 바꾼 사례에서 처음 준 단서도 기록한다.",
       "target_snapshots": {
-        "revision:9수02-03": "2b60641d6b5d657d7df46654c8c198e1a3c23aa1f13a193d4c4edf80a57d5a6c",
+        "revision:9수02-03": "072ab7731be80259fd7e5b1f639a53acc9a267e85556a83df65c2636ca391907",
         "revision:9수02-04": "ddd02f8b73b73b80be3a60f7dca6a1713dbcbc364178bf05b217c9432cb247c9"
       },
       "standard_codes": [
@@ -69473,7 +69473,7 @@
       "does_not_establish": "공식을 싣거나 넓이 수치 하나를 묻는 것만으로 분할과 재구성의 설명을 확인했다고 보지 않는다.",
       "target_snapshots": {
         "revision:6수03-13": "60757c92a4f31c8858214593f214780d96a35a4ce42fbc6b82bf0e442d99afc6",
-        "revision:6수03-14": "506af2d76d6f8aaa548feb6a616f4b2b9e7ec73280763c819214dfd0ecd8c0e3"
+        "revision:6수03-14": "da0a49b19ca427580318216b8a0f899157e529d9f663b8f77b4a10633f26cce4"
       },
       "standard_codes": [
         "6수03-13",
@@ -69510,8 +69510,8 @@
       "support": "응답 자료로 모비율을 추정하고 검정을 해석하는 일과 수집 운영 상태를 확인하는 일을 구분한다.",
       "does_not_establish": "수집 조건이 확인되지 않은 가상 표본에서 모집단 결론을 내리지 않는다. 유의하지 않은 결과를 모비율이 정확히 0.5라는 증거로 쓰지 않는다.",
       "target_snapshots": {
-        "revision:12실통03-03": "3cbcc83609a59f1bb684bf1431ef0a52f755dc7cffe994205c6abdff5f210e5e",
-        "revision:12실통03-04": "ac578a3d5033c1e3e4185a059286c3d45ace6385c597ad907bb6af76e0e9d9c9"
+        "revision:12실통03-03": "c9f2eee9b4f0febc952d34aa9c85ecc54c5e75e710ffb25c2435eeb22d8c0734",
+        "revision:12실통03-04": "a97d21ac3995843800611d717316e2abe06925affc07fad52bcf82b1d9c111a1"
       },
       "standard_codes": [
         "12실통03-03",
@@ -69668,7 +69668,7 @@
       "support": "자연수 나눗셈의 몫을 분수로 표현하는 수행과 분수를 단위분수로 나누는 수행을 따로 확인한다.",
       "does_not_establish": "첫 과제의 성공만으로 분수의 나눗셈을 할 수 있다고 판단하지 않는다. 첫 과제가 모든 학습자에게 고정된 선행 순서라고 가정하지 않는다.",
       "target_snapshots": {
-        "revision:6수01-10": "2c5e5dbb4c2b7f2691db9ae4a7fc834ed96e56297cbf7c7af855af2fb848e068",
+        "revision:6수01-10": "8730def69f7b1cb1e89ce25ae394af441042868118207c41d0cb3404a9fa5223",
         "revision:6수01-11": "dcbeaff348fb2412c0e118ef78f330ec4be0692896a721810e4d79ef9e092117"
       },
       "standard_codes": [
@@ -69689,7 +69689,7 @@
       "does_not_establish": "주어진 식을 따라 계산한 응답만으로 새 장면에 적용했다고 판단하지 않는다. 전체 정보가 없는 경우에는 비율을 확정하지 않는다.",
       "target_snapshots": {
         "revision:6수02-02": "6144d1755f2499ffaca139f6c7f06e32e03b58d83c71fdc41a726ad7181d2334",
-        "revision:6수02-03": "47c633d30db616488dee14201004ab49e147513b767a96f1b20527b5dc0635dc"
+        "revision:6수02-03": "38f69dbd33745f7ea264462188d00116e24458e3b448b633694e79355c37d782"
       },
       "standard_codes": [
         "6수02-02",
@@ -69721,7 +69721,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:9수02-03": "2b60641d6b5d657d7df46654c8c198e1a3c23aa1f13a193d4c4edf80a57d5a6c",
+        "revision:9수02-03": "072ab7731be80259fd7e5b1f639a53acc9a267e85556a83df65c2636ca391907",
         "revision:9수02-04": "ddd02f8b73b73b80be3a60f7dca6a1713dbcbc364178bf05b217c9432cb247c9"
       }
     },
@@ -69873,7 +69873,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:9수02-03": "2b60641d6b5d657d7df46654c8c198e1a3c23aa1f13a193d4c4edf80a57d5a6c",
+        "revision:9수02-03": "072ab7731be80259fd7e5b1f639a53acc9a267e85556a83df65c2636ca391907",
         "revision:9수02-04": "ddd02f8b73b73b80be3a60f7dca6a1713dbcbc364178bf05b217c9432cb247c9"
       }
     },
@@ -69930,7 +69930,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:12실통03-04": "ac578a3d5033c1e3e4185a059286c3d45ace6385c597ad907bb6af76e0e9d9c9"
+        "revision:12실통03-04": "a97d21ac3995843800611d717316e2abe06925affc07fad52bcf82b1d9c111a1"
       },
       "empirical_scope": {
         "design": "취학전 기관 무작위 배정과 MPC공립24학교의 High5s개별 배정을 사용한 세 비교. 최초69실시기관과 유치원 결과가 관측된22대조공립학교의 분모를 구별한다.",
@@ -69998,7 +69998,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:12실통03-04": "ac578a3d5033c1e3e4185a059286c3d45ace6385c597ad907bb6af76e0e9d9c9"
+        "revision:12실통03-04": "a97d21ac3995843800611d717316e2abe06925affc07fad52bcf82b1d9c111a1"
       },
       "empirical_scope": {
         "design": "취학 전 기관 무작위 배정과 공립학교 잔류 아동의 유치원 개별 배정을 사용한 추적. 결과는 3학년 행정 자료.",
@@ -70059,7 +70059,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f"
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4"
       }
     },
     {
@@ -70168,7 +70168,7 @@
       "student_validated": false,
       "target_snapshots": {
         "revision:12실통02-02": "85cdf8ef8b66ea5c8ef2eb5c04131cf874e94572593b23bad6fbf8c4bace67c3",
-        "revision:12실통03-04": "ac578a3d5033c1e3e4185a059286c3d45ace6385c597ad907bb6af76e0e9d9c9"
+        "revision:12실통03-04": "a97d21ac3995843800611d717316e2abe06925affc07fad52bcf82b1d9c111a1"
       }
     },
     {
@@ -70203,7 +70203,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:12실통03-04": "ac578a3d5033c1e3e4185a059286c3d45ace6385c597ad907bb6af76e0e9d9c9"
+        "revision:12실통03-04": "a97d21ac3995843800611d717316e2abe06925affc07fad52bcf82b1d9c111a1"
       }
     },
     {
@@ -70269,7 +70269,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:12실통03-04": "ac578a3d5033c1e3e4185a059286c3d45ace6385c597ad907bb6af76e0e9d9c9"
+        "revision:12실통03-04": "a97d21ac3995843800611d717316e2abe06925affc07fad52bcf82b1d9c111a1"
       }
     },
     {
@@ -70302,7 +70302,7 @@
       "student_validated": false,
       "target_snapshots": {
         "revision:12실통02-02": "85cdf8ef8b66ea5c8ef2eb5c04131cf874e94572593b23bad6fbf8c4bace67c3",
-        "revision:12실통03-04": "ac578a3d5033c1e3e4185a059286c3d45ace6385c597ad907bb6af76e0e9d9c9"
+        "revision:12실통03-04": "a97d21ac3995843800611d717316e2abe06925affc07fad52bcf82b1d9c111a1"
       }
     },
     {
@@ -70332,7 +70332,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:12실통03-04": "ac578a3d5033c1e3e4185a059286c3d45ace6385c597ad907bb6af76e0e9d9c9"
+        "revision:12실통03-04": "a97d21ac3995843800611d717316e2abe06925affc07fad52bcf82b1d9c111a1"
       }
     },
     {
@@ -70525,7 +70525,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:12실통03-04": "ac578a3d5033c1e3e4185a059286c3d45ace6385c597ad907bb6af76e0e9d9c9"
+        "revision:12실통03-04": "a97d21ac3995843800611d717316e2abe06925affc07fad52bcf82b1d9c111a1"
       },
       "empirical_scope": {
         "design": "취학전 기관 무작위 배정과 MPC공립24학교의 High5s개별 배정을 사용한 세 비교. 최초69실시기관과 유치원 결과가 관측된22대조공립학교의 분모를 구별한다.",
@@ -70680,7 +70680,7 @@
       "student_validated": false,
       "target_snapshots": {
         "revision:12실통02-02": "85cdf8ef8b66ea5c8ef2eb5c04131cf874e94572593b23bad6fbf8c4bace67c3",
-        "revision:12실통03-04": "ac578a3d5033c1e3e4185a059286c3d45ace6385c597ad907bb6af76e0e9d9c9"
+        "revision:12실통03-04": "a97d21ac3995843800611d717316e2abe06925affc07fad52bcf82b1d9c111a1"
       }
     },
     {
@@ -70910,7 +70910,7 @@
       "student_validated": false,
       "target_snapshots": {
         "revision:12실통02-02": "85cdf8ef8b66ea5c8ef2eb5c04131cf874e94572593b23bad6fbf8c4bace67c3",
-        "revision:12실통03-04": "ac578a3d5033c1e3e4185a059286c3d45ace6385c597ad907bb6af76e0e9d9c9"
+        "revision:12실통03-04": "a97d21ac3995843800611d717316e2abe06925affc07fad52bcf82b1d9c111a1"
       }
     },
     {
@@ -76847,7 +76847,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:12미적Ⅱ-01-01": "9d651ec268afb171133eebe179b2367d2c59dd1ee350fda9a60cc9053baf5fac"
+        "revision:12미적Ⅱ-01-01": "d6f3e30675da714ed3dfc92e6660d2e6fa9d21965aeef6a8729e93847731e739"
       }
     },
     {
@@ -76874,7 +76874,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:12미적Ⅱ-01-01": "9d651ec268afb171133eebe179b2367d2c59dd1ee350fda9a60cc9053baf5fac"
+        "revision:12미적Ⅱ-01-01": "d6f3e30675da714ed3dfc92e6660d2e6fa9d21965aeef6a8729e93847731e739"
       }
     },
     {
@@ -76986,7 +76986,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:12미적Ⅱ-01-01": "9d651ec268afb171133eebe179b2367d2c59dd1ee350fda9a60cc9053baf5fac",
+        "revision:12미적Ⅱ-01-01": "d6f3e30675da714ed3dfc92e6660d2e6fa9d21965aeef6a8729e93847731e739",
         "revision:12미적Ⅱ-01-04": "cd336b68ddb4eed7dd14263af9678057d74c09c15a451faeabcb607129c4fcd3"
       }
     },
@@ -83284,7 +83284,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:12실통03-01": "f50e157da392ad6869519e08aaaeb1dbc083104c685b1a9c92ffd630bb9013e0"
+        "revision:12실통03-01": "7b180a6568f1aef6cde69e9493f508ab333defd31cbb7bcb669182d8f25d1f41"
       }
     },
     {
@@ -83312,7 +83312,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:12실통03-01": "f50e157da392ad6869519e08aaaeb1dbc083104c685b1a9c92ffd630bb9013e0"
+        "revision:12실통03-01": "7b180a6568f1aef6cde69e9493f508ab333defd31cbb7bcb669182d8f25d1f41"
       }
     },
     {
@@ -83341,7 +83341,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:12실통03-01": "f50e157da392ad6869519e08aaaeb1dbc083104c685b1a9c92ffd630bb9013e0"
+        "revision:12실통03-01": "7b180a6568f1aef6cde69e9493f508ab333defd31cbb7bcb669182d8f25d1f41"
       }
     },
     {
@@ -83369,7 +83369,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:12실통03-01": "f50e157da392ad6869519e08aaaeb1dbc083104c685b1a9c92ffd630bb9013e0"
+        "revision:12실통03-01": "7b180a6568f1aef6cde69e9493f508ab333defd31cbb7bcb669182d8f25d1f41"
       }
     },
     {
@@ -83397,7 +83397,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:12실통03-01": "f50e157da392ad6869519e08aaaeb1dbc083104c685b1a9c92ffd630bb9013e0"
+        "revision:12실통03-01": "7b180a6568f1aef6cde69e9493f508ab333defd31cbb7bcb669182d8f25d1f41"
       }
     },
     {
@@ -83427,7 +83427,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:12실통03-01": "f50e157da392ad6869519e08aaaeb1dbc083104c685b1a9c92ffd630bb9013e0"
+        "revision:12실통03-01": "7b180a6568f1aef6cde69e9493f508ab333defd31cbb7bcb669182d8f25d1f41"
       }
     },
     {
@@ -83458,8 +83458,8 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:12실통04-01": "6ba62e4ea7921eef16c37c00d8e978291b4be3f3c5b5b12e94184543438dd938",
-        "revision:12실통04-02": "dfd7717013e6b1419b163794d98fc932d777118c7307a2396aeefcbc0e8bd274"
+        "revision:12실통04-01": "7a62d937736c14b9534c47048c4f8bc7c41bade29048a8bd23205d74ee651b47",
+        "revision:12실통04-02": "6cfb75772c3ef897a769b7bf95435339c1da3102cec3f36bf21cfbb5b01c94cb"
       }
     },
     {
@@ -83489,7 +83489,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:12실통04-01": "6ba62e4ea7921eef16c37c00d8e978291b4be3f3c5b5b12e94184543438dd938"
+        "revision:12실통04-01": "7a62d937736c14b9534c47048c4f8bc7c41bade29048a8bd23205d74ee651b47"
       }
     },
     {
@@ -83517,7 +83517,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:12실통04-02": "dfd7717013e6b1419b163794d98fc932d777118c7307a2396aeefcbc0e8bd274"
+        "revision:12실통04-02": "6cfb75772c3ef897a769b7bf95435339c1da3102cec3f36bf21cfbb5b01c94cb"
       }
     },
     {
@@ -83547,8 +83547,8 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:12실통04-01": "6ba62e4ea7921eef16c37c00d8e978291b4be3f3c5b5b12e94184543438dd938",
-        "revision:12실통04-02": "dfd7717013e6b1419b163794d98fc932d777118c7307a2396aeefcbc0e8bd274"
+        "revision:12실통04-01": "7a62d937736c14b9534c47048c4f8bc7c41bade29048a8bd23205d74ee651b47",
+        "revision:12실통04-02": "6cfb75772c3ef897a769b7bf95435339c1da3102cec3f36bf21cfbb5b01c94cb"
       }
     },
     {
@@ -83576,7 +83576,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:12실통04-02": "dfd7717013e6b1419b163794d98fc932d777118c7307a2396aeefcbc0e8bd274"
+        "revision:12실통04-02": "6cfb75772c3ef897a769b7bf95435339c1da3102cec3f36bf21cfbb5b01c94cb"
       }
     },
     {
@@ -83605,7 +83605,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:12실통04-01": "6ba62e4ea7921eef16c37c00d8e978291b4be3f3c5b5b12e94184543438dd938"
+        "revision:12실통04-01": "7a62d937736c14b9534c47048c4f8bc7c41bade29048a8bd23205d74ee651b47"
       }
     },
     {
@@ -86702,7 +86702,7 @@
       "student_validated": false,
       "target_snapshots": {
         "revision:6수02-02": "6144d1755f2499ffaca139f6c7f06e32e03b58d83c71fdc41a726ad7181d2334",
-        "revision:6수02-03": "47c633d30db616488dee14201004ab49e147513b767a96f1b20527b5dc0635dc",
+        "revision:6수02-03": "38f69dbd33745f7ea264462188d00116e24458e3b448b633694e79355c37d782",
         "revision:6수02-04": "3412732e05546031902e779f0ddeb051163661e8264757319a6a91bae6933d85",
         "revision:9수02-01": "ebff0169e35cda4aaf1c67eeb8e17438a1d8ae38b34a390d6920fa31d0c4f5f3"
       }
@@ -86887,7 +86887,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:12실통03-04": "ac578a3d5033c1e3e4185a059286c3d45ace6385c597ad907bb6af76e0e9d9c9"
+        "revision:12실통03-04": "a97d21ac3995843800611d717316e2abe06925affc07fad52bcf82b1d9c111a1"
       }
     },
     {
@@ -86915,7 +86915,7 @@
         "study_family": "MDRC_MAKING_PRE_K_COUNT_HIGH_5S"
       },
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f"
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4"
       },
       "independent_review": false,
       "student_validated": false
@@ -86943,7 +86943,7 @@
         "study_family": "MDRC_MAKING_PRE_K_COUNT_HIGH_5S"
       },
       "target_snapshots": {
-        "revision:12실통03-04": "ac578a3d5033c1e3e4185a059286c3d45ace6385c597ad907bb6af76e0e9d9c9"
+        "revision:12실통03-04": "a97d21ac3995843800611d717316e2abe06925affc07fad52bcf82b1d9c111a1"
       },
       "independent_review": false,
       "student_validated": false
@@ -86977,7 +86977,7 @@
         "study_family": "MDRC_MAKING_PRE_K_COUNT_HIGH_5S"
       },
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f",
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4",
         "revision:2수01-04": "8bafe85ccccd50f0d08914c4f3c6cf5b2ad7cb444acd8d43cbff7cef8170668f",
         "revision:2수01-05": "df5f092a08749ddf222fe7e3290c5cba1c89333658bf98d8be6646ffa5291eae"
       },
@@ -87012,7 +87012,7 @@
         "study_family": "MDRC_MAKING_PRE_K_COUNT_HIGH_5S"
       },
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f",
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4",
         "revision:12실통02-02": "85cdf8ef8b66ea5c8ef2eb5c04131cf874e94572593b23bad6fbf8c4bace67c3"
       },
       "independent_review": false,
@@ -87066,7 +87066,7 @@
       "support": "논문의 중재 소개는 1부터 수의 순서를 말하는 것과 지정한 수에서 그 순서를 이어 말하는 예를 제시한다. 자체 과제에서는 5부터 8까지 말하게 한 뒤, 다섯 개가 있는 곳에 세 개를 더하면서 새 물체마다 6·7·8을 대응하는지 따로 본다.",
       "does_not_establish": "같은 수열 발화여도 덧셈에서 첫 묶음의 양을 유지하고 새로 넣은 물체만 세는지는 별도로 확인한다. 논문은 두 수행의 보편적인 필수 순서나 이 과제의 국내 수업 효과를 검증하지 않았다.",
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f",
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4",
         "revision:2수01-06": "0c991bf9f2e558ee6b7237c2904e5fc204974f84057eb636f2569ddb199ee42c"
       },
       "independent_review": false,
@@ -87095,7 +87095,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f",
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4",
         "revision:2수01-02": "4528a7d149a4286f7fa5f58b467a254dbe4acac3d3e91ce5448456736541251f"
       }
     },
@@ -87121,7 +87121,7 @@
       "independent_review": false,
       "student_validated": false,
       "target_snapshots": {
-        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f",
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4",
         "revision:12실통02-02": "85cdf8ef8b66ea5c8ef2eb5c04131cf874e94572593b23bad6fbf8c4bace67c3"
       }
     },
@@ -87222,7 +87222,7 @@
       "does_not_establish": "그림 2 마지막 칸의 값으로 원동의 코호트 이탈률을 산출할 수 없다. 622와 613의 차이 9명은 두 집합 사이의 단순 제외 인원으로 읽을 수 없으며 관측 여부와 프로그램 참여도 따로 기록한다.",
       "target_snapshots": {
         "revision:12실통02-02": "85cdf8ef8b66ea5c8ef2eb5c04131cf874e94572593b23bad6fbf8c4bace67c3",
-        "revision:12실통03-04": "ac578a3d5033c1e3e4185a059286c3d45ace6385c597ad907bb6af76e0e9d9c9"
+        "revision:12실통03-04": "a97d21ac3995843800611d717316e2abe06925affc07fad52bcf82b1d9c111a1"
       },
       "independent_review": false,
       "student_validated": false,
@@ -87252,7 +87252,7 @@
       "support": "표 6은 교실 주당 280분과 High 5s 추가 75분을 제시한다. 기존 280분을 분모로 한 증가율은 75/280=15/56, 약 26.8%다. 논의에는 27%, 17쪽 웹 추출문에는 2%가 나온다. 추가 후 합계 355분에서 75분이 차지하는 비율은 75/355, 약 21.1%다.",
       "does_not_establish": "웹 추출문 안의 차이를 표시했다. 출판 판면이나 공식 정오표를 확인할 때까지 17쪽의 인쇄 표기를 확정할 수 없다. 두 시간은 집계값이며 아동마다 75분을 제공받았다는 뜻으로 해석할 수 없다.",
       "target_snapshots": {
-        "revision:6수02-03": "47c633d30db616488dee14201004ab49e147513b767a96f1b20527b5dc0635dc",
+        "revision:6수02-03": "38f69dbd33745f7ea264462188d00116e24458e3b448b633694e79355c37d782",
         "revision:12실통02-02": "85cdf8ef8b66ea5c8ef2eb5c04131cf874e94572593b23bad6fbf8c4bace67c3"
       },
       "independent_review": false,
@@ -87294,7 +87294,7 @@
       "support": "표 8의 배경 특성과 학교를 조정한 REMA-K 평균은 39.47과 37.90, 차이 1.57, 효과크기 .19, 표시 p=.01(별 두 개)다. WJ 응용문제는 차이 1.19, 효과크기 .09, p=.18이다. 표 주석의 효과크기 분모는 분석 대조군 표준편차이며 REMA-K 규준의 SD 10과 쓰임이 다르다.",
       "does_not_establish": "두 검사에서 따로 얻은 p값으로 검사 간 효과 차이를 검정할 수 없다. 결과는 집단의 사후 평균 비교다. 반올림된 p로 정확한 유의수준 위치를 복원하지 않는다. 분석 절의 결측 공변량 다중대치와 표 주석의 평균 대치 표현은 그대로 기록했다.",
       "target_snapshots": {
-        "revision:12실통03-04": "ac578a3d5033c1e3e4185a059286c3d45ace6385c597ad907bb6af76e0e9d9c9"
+        "revision:12실통03-04": "a97d21ac3995843800611d717316e2abe06925affc07fad52bcf82b1d9c111a1"
       },
       "independent_review": false,
       "student_validated": false,
@@ -87326,7 +87326,7 @@
       "does_not_establish": "교실 수학 시간의 층화는 탐색 분석이며 유의확률을 다중 비교용으로 조정하지 않았다. 긴 층의 효과가 따로 유의하더라도 두 층 REMA-K 효과가 다르다는 결론은 이 검정에서 성립하지 않는다. p=.00은 정확한 0으로 읽지 않으며, 시간 자체는 무작위로 배정하지 않았다.",
       "target_snapshots": {
         "revision:12실통02-02": "85cdf8ef8b66ea5c8ef2eb5c04131cf874e94572593b23bad6fbf8c4bace67c3",
-        "revision:12실통03-04": "ac578a3d5033c1e3e4185a059286c3d45ace6385c597ad907bb6af76e0e9d9c9"
+        "revision:12실통03-04": "a97d21ac3995843800611d717316e2abe06925affc07fad52bcf82b1d9c111a1"
       },
       "independent_review": false,
       "student_validated": false,
@@ -87872,6 +87872,50 @@
         "revision:12수문04-02": "071a9875c42864d0a2f7fc48b9f2d4da9fbec329977d33339dce885d7e1a747b",
         "revision:12수문04-03": "c8ec4444d37da3b73e4675a5f173235822a17450c7ad8f2eff377fa7b973e388",
         "revision:12수문04-04": "a41442f9faf606821cfc4476cd411dfc9f0e19e7a63f59e2d348f0df5fa2fb23"
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "scope": "수업 질문에 상황을 명시하고, 수학적 설명과 반례, 초기 사례의 실제 풀이와 적용 조건, 통계 용어를 교정했다. 기존 문헌의 주장과 지원 범위를 대조했다.",
+      "previous_target_snapshots": {
+        "revision:12미적Ⅱ-01-01": "9d651ec268afb171133eebe179b2367d2c59dd1ee350fda9a60cc9053baf5fac",
+        "revision:12실통03-01": "f50e157da392ad6869519e08aaaeb1dbc083104c685b1a9c92ffd630bb9013e0",
+        "revision:12실통03-02": "8c0131199740e6b3490dabf9e5def8c8610ef818c12bc655816e75b90db39a0a",
+        "revision:12실통03-03": "3cbcc83609a59f1bb684bf1431ef0a52f755dc7cffe994205c6abdff5f210e5e",
+        "revision:12실통03-04": "ac578a3d5033c1e3e4185a059286c3d45ace6385c597ad907bb6af76e0e9d9c9",
+        "revision:12실통04-01": "6ba62e4ea7921eef16c37c00d8e978291b4be3f3c5b5b12e94184543438dd938",
+        "revision:12실통04-02": "dfd7717013e6b1419b163794d98fc932d777118c7307a2396aeefcbc0e8bd274",
+        "revision:2수01-01": "15430375ba98fa76baeb849127902e0c61ca8344c7818ffa7dc23cd3b570729f",
+        "revision:2수03-12": "a2804e848cf0f43a457d201e3e295883ab97a22bd3b96406d8856cfa43e022ff",
+        "revision:6수01-10": "2c5e5dbb4c2b7f2691db9ae4a7fc834ed96e56297cbf7c7af855af2fb848e068",
+        "revision:6수02-03": "47c633d30db616488dee14201004ab49e147513b767a96f1b20527b5dc0635dc",
+        "revision:6수03-14": "506af2d76d6f8aaa548feb6a616f4b2b9e7ec73280763c819214dfd0ecd8c0e3",
+        "revision:9수02-03": "2b60641d6b5d657d7df46654c8c198e1a3c23aa1f13a193d4c4edf80a57d5a6c"
+      },
+      "new_target_snapshots": {
+        "revision:12미적Ⅱ-01-01": "d6f3e30675da714ed3dfc92e6660d2e6fa9d21965aeef6a8729e93847731e739",
+        "revision:12실통03-01": "7b180a6568f1aef6cde69e9493f508ab333defd31cbb7bcb669182d8f25d1f41",
+        "revision:12실통03-02": "11cddbbe873ab2475217777438d8fc7cc818475d3419d9141db67bded2b63655",
+        "revision:12실통03-03": "c9f2eee9b4f0febc952d34aa9c85ecc54c5e75e710ffb25c2435eeb22d8c0734",
+        "revision:12실통03-04": "a97d21ac3995843800611d717316e2abe06925affc07fad52bcf82b1d9c111a1",
+        "revision:12실통04-01": "7a62d937736c14b9534c47048c4f8bc7c41bade29048a8bd23205d74ee651b47",
+        "revision:12실통04-02": "6cfb75772c3ef897a769b7bf95435339c1da3102cec3f36bf21cfbb5b01c94cb",
+        "revision:2수01-01": "778e27b934b8d38e69c56297e17a3826fe035b4da16c2f8313db53022cf79af4",
+        "revision:2수03-12": "4a570a83e96839a0c227b07bd9fd0c2910ecb728df9584ebbc78534bb150e0b1",
+        "revision:6수01-10": "34403dfba8ad2ad2da2d74e5071f57dbb13df27d70c1f0d68f23e162ab81c2f7",
+        "revision:6수02-03": "38f69dbd33745f7ea264462188d00116e24458e3b448b633694e79355c37d782",
+        "revision:6수03-14": "da0a49b19ca427580318216b8a0f899157e529d9f663b8f77b4a10633f26cce4",
+        "revision:9수02-03": "072ab7731be80259fd7e5b1f639a53acc9a267e85556a83df65c2636ca391907"
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "scope": "분수 몫의 예시 풀이에서 등식의 왼쪽 3에도 길이 단위 m를 표시했다. 몫과 조건, 근거의 지원 범위를 대조했다.",
+      "previous_target_snapshots": {
+        "revision:6수01-10": "34403dfba8ad2ad2da2d74e5071f57dbb13df27d70c1f0d68f23e162ab81c2f7"
+      },
+      "new_target_snapshots": {
+        "revision:6수01-10": "8730def69f7b1cb1e89ce25ae394af441042868118207c41d0cb3404a9fa5223"
       }
     }
   ]

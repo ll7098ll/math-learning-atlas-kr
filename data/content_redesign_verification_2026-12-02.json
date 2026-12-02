@@ -1,0 +1,6999 @@
+{
+  "date": "2026-12-02",
+  "baseline": "a2228b0577e7b694",
+  "version": "57129251db5946dc",
+  "counts": {
+    "probes": 1240,
+    "additional": 805,
+    "cases": 571,
+    "explanation": 504,
+    "partial": 265
+  },
+  "standards": 435,
+  "curriculum_items": 571,
+  "scope": "편집 원장·이전 스냅샷과 새 스냅샷 구조 및 내용 대조. 사람의 전체 수학 독해나 학생 검증과 별개.",
+  "entries": [
+    {
+      "code": "2수01-01",
+      "level": "초등학교",
+      "band": "1~2학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 2,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "2수01-02",
+      "level": "초등학교",
+      "band": "1~2학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "2수01-03",
+      "level": "초등학교",
+      "band": "1~2학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 2,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "2수01-04",
+      "level": "초등학교",
+      "band": "1~2학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "2수01-05",
+      "level": "초등학교",
+      "band": "1~2학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 2,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "2수01-06",
+      "level": "초등학교",
+      "band": "1~2학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 0,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "2수01-07",
+      "level": "초등학교",
+      "band": "1~2학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "2수01-08",
+      "level": "초등학교",
+      "band": "1~2학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "2수01-09",
+      "level": "초등학교",
+      "band": "1~2학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 0,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "2수01-10",
+      "level": "초등학교",
+      "band": "1~2학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 2,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "2수01-11",
+      "level": "초등학교",
+      "band": "1~2학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 0,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "2수02-01",
+      "level": "초등학교",
+      "band": "1~2학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "2수02-02",
+      "level": "초등학교",
+      "band": "1~2학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "2수03-01",
+      "level": "초등학교",
+      "band": "1~2학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "2수03-02",
+      "level": "초등학교",
+      "band": "1~2학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "2수03-03",
+      "level": "초등학교",
+      "band": "1~2학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "2수03-04",
+      "level": "초등학교",
+      "band": "1~2학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "2수03-05",
+      "level": "초등학교",
+      "band": "1~2학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "2수03-06",
+      "level": "초등학교",
+      "band": "1~2학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 3,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "2수03-07",
+      "level": "초등학교",
+      "band": "1~2학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "2수03-08",
+      "level": "초등학교",
+      "band": "1~2학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "2수03-09",
+      "level": "초등학교",
+      "band": "1~2학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 2,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "2수03-10",
+      "level": "초등학교",
+      "band": "1~2학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 0,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "2수03-11",
+      "level": "초등학교",
+      "band": "1~2학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "2수03-12",
+      "level": "초등학교",
+      "band": "1~2학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 1,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "2수03-13",
+      "level": "초등학교",
+      "band": "1~2학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 2,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "2수04-01",
+      "level": "초등학교",
+      "band": "1~2학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "2수04-02",
+      "level": "초등학교",
+      "band": "1~2학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "2수04-03",
+      "level": "초등학교",
+      "band": "1~2학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 0,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "4수01-01",
+      "level": "초등학교",
+      "band": "3~4학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 1,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "4수01-02",
+      "level": "초등학교",
+      "band": "3~4학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 2,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "4수01-03",
+      "level": "초등학교",
+      "band": "3~4학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 0,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "4수01-04",
+      "level": "초등학교",
+      "band": "3~4학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 2,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "4수01-05",
+      "level": "초등학교",
+      "band": "3~4학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 3,
+      "scoped_conditions": 3,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "4수01-06",
+      "level": "초등학교",
+      "band": "3~4학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 2,
+      "scoped_conditions": 1,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "4수01-07",
+      "level": "초등학교",
+      "band": "3~4학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 0,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "4수01-08",
+      "level": "초등학교",
+      "band": "3~4학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 4,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "4수01-09",
+      "level": "초등학교",
+      "band": "3~4학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 0,
+      "scoped_conditions": 2,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "4수01-10",
+      "level": "초등학교",
+      "band": "3~4학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 2,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "4수01-11",
+      "level": "초등학교",
+      "band": "3~4학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 2,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "4수01-12",
+      "level": "초등학교",
+      "band": "3~4학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 1,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "4수01-13",
+      "level": "초등학교",
+      "band": "3~4학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 2,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "4수01-14",
+      "level": "초등학교",
+      "band": "3~4학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 0,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "4수01-15",
+      "level": "초등학교",
+      "band": "3~4학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "4수01-16",
+      "level": "초등학교",
+      "band": "3~4학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 0,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "4수02-01",
+      "level": "초등학교",
+      "band": "3~4학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "4수02-02",
+      "level": "초등학교",
+      "band": "3~4학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 0,
+      "scoped_conditions": 1,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "4수02-03",
+      "level": "초등학교",
+      "band": "3~4학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 1,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "4수03-01",
+      "level": "초등학교",
+      "band": "3~4학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "4수03-02",
+      "level": "초등학교",
+      "band": "3~4학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 2,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "4수03-03",
+      "level": "초등학교",
+      "band": "3~4학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 2,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "4수03-04",
+      "level": "초등학교",
+      "band": "3~4학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "4수03-05",
+      "level": "초등학교",
+      "band": "3~4학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "4수03-06",
+      "level": "초등학교",
+      "band": "3~4학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 1,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "4수03-07",
+      "level": "초등학교",
+      "band": "3~4학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "4수03-08",
+      "level": "초등학교",
+      "band": "3~4학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "4수03-09",
+      "level": "초등학교",
+      "band": "3~4학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "4수03-10",
+      "level": "초등학교",
+      "band": "3~4학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 3,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "4수03-11",
+      "level": "초등학교",
+      "band": "3~4학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 2,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "4수03-12",
+      "level": "초등학교",
+      "band": "3~4학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 2,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "4수03-13",
+      "level": "초등학교",
+      "band": "3~4학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 2,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "4수03-14",
+      "level": "초등학교",
+      "band": "3~4학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 0,
+      "scoped_conditions": 2,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "4수03-15",
+      "level": "초등학교",
+      "band": "3~4학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 2,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "4수03-16",
+      "level": "초등학교",
+      "band": "3~4학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 2,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "4수03-17",
+      "level": "초등학교",
+      "band": "3~4학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 1,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "4수03-18",
+      "level": "초등학교",
+      "band": "3~4학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 1,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "4수03-19",
+      "level": "초등학교",
+      "band": "3~4학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 1,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "4수03-20",
+      "level": "초등학교",
+      "band": "3~4학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 1,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "4수03-21",
+      "level": "초등학교",
+      "band": "3~4학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 1,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "4수03-22",
+      "level": "초등학교",
+      "band": "3~4학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 1,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "4수03-23",
+      "level": "초등학교",
+      "band": "3~4학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 1,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "4수03-24",
+      "level": "초등학교",
+      "band": "3~4학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 2,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "4수03-25",
+      "level": "초등학교",
+      "band": "3~4학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 0,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "4수04-01",
+      "level": "초등학교",
+      "band": "3~4학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 0,
+      "scoped_conditions": 3,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "4수04-02",
+      "level": "초등학교",
+      "band": "3~4학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 2,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "4수04-03",
+      "level": "초등학교",
+      "band": "3~4학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 2,
+      "scoped_conditions": 6,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "6수01-01",
+      "level": "초등학교",
+      "band": "5~6학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 4,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "6수01-02",
+      "level": "초등학교",
+      "band": "5~6학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 1,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "6수01-03",
+      "level": "초등학교",
+      "band": "5~6학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 2,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "6수01-04",
+      "level": "초등학교",
+      "band": "5~6학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 3,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "6수01-05",
+      "level": "초등학교",
+      "band": "5~6학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 4,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "6수01-06",
+      "level": "초등학교",
+      "band": "5~6학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 3,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "6수01-07",
+      "level": "초등학교",
+      "band": "5~6학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 0,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "6수01-08",
+      "level": "초등학교",
+      "band": "5~6학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "6수01-09",
+      "level": "초등학교",
+      "band": "5~6학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 2,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "6수01-10",
+      "level": "초등학교",
+      "band": "5~6학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 8,
+      "additional_questions": 7,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 8
+      }
+    },
+    {
+      "code": "6수01-11",
+      "level": "초등학교",
+      "band": "5~6학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 2,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "6수01-12",
+      "level": "초등학교",
+      "band": "5~6학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "6수01-13",
+      "level": "초등학교",
+      "band": "5~6학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 2,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "6수01-14",
+      "level": "초등학교",
+      "band": "5~6학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 0,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "6수01-15",
+      "level": "초등학교",
+      "band": "5~6학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 2,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "6수02-01",
+      "level": "초등학교",
+      "band": "5~6학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 2,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "6수02-02",
+      "level": "초등학교",
+      "band": "5~6학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 2,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "6수02-03",
+      "level": "초등학교",
+      "band": "5~6학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 9,
+      "additional_questions": 8,
+      "explanatory_edits": 1,
+      "scoped_conditions": 4,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 9
+      }
+    },
+    {
+      "code": "6수02-04",
+      "level": "초등학교",
+      "band": "5~6학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 2,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "6수02-05",
+      "level": "초등학교",
+      "band": "5~6학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 0,
+      "scoped_conditions": 5,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "6수03-01",
+      "level": "초등학교",
+      "band": "5~6학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 2,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "6수03-02",
+      "level": "초등학교",
+      "band": "5~6학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 2,
+      "scoped_conditions": 5,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "6수03-03",
+      "level": "초등학교",
+      "band": "5~6학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 2,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "6수03-04",
+      "level": "초등학교",
+      "band": "5~6학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 2,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "6수03-05",
+      "level": "초등학교",
+      "band": "5~6학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "6수03-06",
+      "level": "초등학교",
+      "band": "5~6학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "6수03-07",
+      "level": "초등학교",
+      "band": "5~6학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "6수03-08",
+      "level": "초등학교",
+      "band": "5~6학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "6수03-09",
+      "level": "초등학교",
+      "band": "5~6학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 0,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "6수03-10",
+      "level": "초등학교",
+      "band": "5~6학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 2,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "6수03-11",
+      "level": "초등학교",
+      "band": "5~6학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 2,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "6수03-12",
+      "level": "초등학교",
+      "band": "5~6학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 2,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "6수03-13",
+      "level": "초등학교",
+      "band": "5~6학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 0,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "6수03-14",
+      "level": "초등학교",
+      "band": "5~6학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 9,
+      "additional_questions": 8,
+      "explanatory_edits": 0,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 9
+      }
+    },
+    {
+      "code": "6수03-15",
+      "level": "초등학교",
+      "band": "5~6학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 4,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "6수03-16",
+      "level": "초등학교",
+      "band": "5~6학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 2,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "6수03-17",
+      "level": "초등학교",
+      "band": "5~6학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 0,
+      "scoped_conditions": 4,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "6수03-18",
+      "level": "초등학교",
+      "band": "5~6학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 2,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "6수03-19",
+      "level": "초등학교",
+      "band": "5~6학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 0,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "6수04-01",
+      "level": "초등학교",
+      "band": "5~6학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 0,
+      "scoped_conditions": 5,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "6수04-02",
+      "level": "초등학교",
+      "band": "5~6학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 0,
+      "scoped_conditions": 4,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "6수04-03",
+      "level": "초등학교",
+      "band": "5~6학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 2,
+      "scoped_conditions": 8,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "6수04-04",
+      "level": "초등학교",
+      "band": "5~6학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "6수04-05",
+      "level": "초등학교",
+      "band": "5~6학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "6수04-06",
+      "level": "초등학교",
+      "band": "5~6학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 2,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "9수01-01",
+      "level": "중학교",
+      "band": "1~3학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 2,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "9수01-02",
+      "level": "중학교",
+      "band": "1~3학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 2,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "9수01-03",
+      "level": "중학교",
+      "band": "1~3학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 1,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "9수01-04",
+      "level": "중학교",
+      "band": "1~3학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "9수01-05",
+      "level": "중학교",
+      "band": "1~3학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 4,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "9수01-06",
+      "level": "중학교",
+      "band": "1~3학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 2,
+      "scoped_conditions": 1,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "9수01-07",
+      "level": "중학교",
+      "band": "1~3학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 2,
+      "scoped_conditions": 2,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "9수01-08",
+      "level": "중학교",
+      "band": "1~3학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 2,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "9수01-09",
+      "level": "중학교",
+      "band": "1~3학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "9수01-10",
+      "level": "중학교",
+      "band": "1~3학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 2,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "9수02-01",
+      "level": "중학교",
+      "band": "1~3학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 2,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "9수02-02",
+      "level": "중학교",
+      "band": "1~3학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 1,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "9수02-03",
+      "level": "중학교",
+      "band": "1~3학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 2,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "9수02-04",
+      "level": "중학교",
+      "band": "1~3학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "9수02-05",
+      "level": "중학교",
+      "band": "1~3학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 2,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "9수02-06",
+      "level": "중학교",
+      "band": "1~3학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 2,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "9수02-07",
+      "level": "중학교",
+      "band": "1~3학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 2,
+      "scoped_conditions": 7,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "9수02-08",
+      "level": "중학교",
+      "band": "1~3학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 2,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "9수02-09",
+      "level": "중학교",
+      "band": "1~3학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 2,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "9수02-10",
+      "level": "중학교",
+      "band": "1~3학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 1,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "9수02-11",
+      "level": "중학교",
+      "band": "1~3학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 3,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "9수02-12",
+      "level": "중학교",
+      "band": "1~3학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 2,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "9수02-13",
+      "level": "중학교",
+      "band": "1~3학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 2,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "9수02-14",
+      "level": "중학교",
+      "band": "1~3학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 2,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "9수02-15",
+      "level": "중학교",
+      "band": "1~3학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 3,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "9수02-16",
+      "level": "중학교",
+      "band": "1~3학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 2,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "9수02-17",
+      "level": "중학교",
+      "band": "1~3학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 3,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "9수02-18",
+      "level": "중학교",
+      "band": "1~3학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "9수02-19",
+      "level": "중학교",
+      "band": "1~3학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 2,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "9수02-20",
+      "level": "중학교",
+      "band": "1~3학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 2,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "9수02-21",
+      "level": "중학교",
+      "band": "1~3학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "9수02-22",
+      "level": "중학교",
+      "band": "1~3학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 0,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "9수03-01",
+      "level": "중학교",
+      "band": "1~3학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "9수03-02",
+      "level": "중학교",
+      "band": "1~3학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 2,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "9수03-03",
+      "level": "중학교",
+      "band": "1~3학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 2,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "9수03-04",
+      "level": "중학교",
+      "band": "1~3학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 2,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "9수03-05",
+      "level": "중학교",
+      "band": "1~3학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "9수03-06",
+      "level": "중학교",
+      "band": "1~3학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 3,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "9수03-07",
+      "level": "중학교",
+      "band": "1~3학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 2,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "9수03-08",
+      "level": "중학교",
+      "band": "1~3학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 2,
+      "scoped_conditions": 6,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "9수03-09",
+      "level": "중학교",
+      "band": "1~3학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 1,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "9수03-10",
+      "level": "중학교",
+      "band": "1~3학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 2,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "9수03-11",
+      "level": "중학교",
+      "band": "1~3학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 2,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "9수03-12",
+      "level": "중학교",
+      "band": "1~3학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 2,
+      "scoped_conditions": 2,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "9수03-13",
+      "level": "중학교",
+      "band": "1~3학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 3,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "9수03-14",
+      "level": "중학교",
+      "band": "1~3학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 2,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "9수03-15",
+      "level": "중학교",
+      "band": "1~3학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "9수03-16",
+      "level": "중학교",
+      "band": "1~3학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 2,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "9수03-17",
+      "level": "중학교",
+      "band": "1~3학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "9수03-18",
+      "level": "중학교",
+      "band": "1~3학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 2,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "9수03-19",
+      "level": "중학교",
+      "band": "1~3학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 2,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "9수04-01",
+      "level": "중학교",
+      "band": "1~3학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 3,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "9수04-02",
+      "level": "중학교",
+      "band": "1~3학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 2,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "9수04-03",
+      "level": "중학교",
+      "band": "1~3학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 3,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "9수04-04",
+      "level": "중학교",
+      "band": "1~3학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 4,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "9수04-05",
+      "level": "중학교",
+      "band": "1~3학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "9수04-06",
+      "level": "중학교",
+      "band": "1~3학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 2,
+      "scoped_conditions": 2,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "9수04-07",
+      "level": "중학교",
+      "band": "1~3학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 3,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "9수04-08",
+      "level": "중학교",
+      "band": "1~3학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 2,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "9수04-09",
+      "level": "중학교",
+      "band": "1~3학년군",
+      "subject": "수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 2,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "10공수1-01-01",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "공통수학1",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 6,
+      "additional_questions": 5,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 6
+      }
+    },
+    {
+      "code": "10공수1-01-02",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "공통수학1",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 2,
+      "scoped_conditions": 4,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "10공수1-01-03",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "공통수학1",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 6,
+      "additional_questions": 5,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 6
+      }
+    },
+    {
+      "code": "10공수1-02-01",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "공통수학1",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 4,
+      "additional_questions": 3,
+      "explanatory_edits": 1,
+      "scoped_conditions": 2,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 4
+      }
+    },
+    {
+      "code": "10공수1-02-02",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "공통수학1",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "10공수1-02-03",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "공통수학1",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "10공수1-02-04",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "공통수학1",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "10공수1-02-05",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "공통수학1",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 0,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "10공수1-02-06",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "공통수학1",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 4,
+      "additional_questions": 3,
+      "explanatory_edits": 2,
+      "scoped_conditions": 1,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 4
+      }
+    },
+    {
+      "code": "10공수1-02-07",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "공통수학1",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 2,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "10공수1-02-08",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "공통수학1",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 5,
+      "additional_questions": 4,
+      "explanatory_edits": 2,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 5
+      }
+    },
+    {
+      "code": "10공수1-02-09",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "공통수학1",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "10공수1-02-10",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "공통수학1",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "10공수1-02-11",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "공통수학1",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 4,
+      "additional_questions": 3,
+      "explanatory_edits": 2,
+      "scoped_conditions": 2,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 4
+      }
+    },
+    {
+      "code": "10공수1-03-01",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "공통수학1",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 2,
+      "scoped_conditions": 2,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "10공수1-03-02",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "공통수학1",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 0,
+      "scoped_conditions": 1,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "10공수1-03-03",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "공통수학1",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 0,
+      "scoped_conditions": 1,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "10공수1-04-01",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "공통수학1",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 2,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "10공수1-04-02",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "공통수학1",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 4,
+      "additional_questions": 3,
+      "explanatory_edits": 2,
+      "scoped_conditions": 1,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 4
+      }
+    },
+    {
+      "code": "10공수2-01-01",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "공통수학2",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 2,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "10공수2-01-02",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "공통수학2",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "10공수2-01-03",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "공통수학2",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 1,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "10공수2-01-04",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "공통수학2",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 1,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "10공수2-01-05",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "공통수학2",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 2,
+      "scoped_conditions": 1,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "10공수2-01-06",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "공통수학2",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 1,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "10공수2-01-07",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "공통수학2",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 6,
+      "additional_questions": 5,
+      "explanatory_edits": 1,
+      "scoped_conditions": 1,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 6
+      }
+    },
+    {
+      "code": "10공수2-02-01",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "공통수학2",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 2,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "10공수2-02-02",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "공통수학2",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "10공수2-02-03",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "공통수학2",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 2,
+      "scoped_conditions": 1,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "10공수2-02-04",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "공통수학2",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 1,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "10공수2-02-05",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "공통수학2",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "10공수2-02-06",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "공통수학2",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "10공수2-02-07",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "공통수학2",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 2,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "10공수2-02-08",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "공통수학2",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 2,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "10공수2-03-01",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "공통수학2",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 3,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "10공수2-03-02",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "공통수학2",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 2,
+      "scoped_conditions": 1,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "10공수2-03-03",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "공통수학2",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 2,
+      "scoped_conditions": 3,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "10공수2-03-04",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "공통수학2",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 2,
+      "scoped_conditions": 1,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "10공수2-03-05",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "공통수학2",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 2,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "10기수1-01-01",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "기본수학1",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 4,
+      "additional_questions": 3,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 4
+      }
+    },
+    {
+      "code": "10기수1-01-02",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "기본수학1",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "10기수1-01-03",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "기본수학1",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "10기수1-02-01",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "기본수학1",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "10기수1-02-02",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "기본수학1",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 2,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "10기수1-02-03",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "기본수학1",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 2,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "10기수1-02-04",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "기본수학1",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "10기수1-02-05",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "기본수학1",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 1,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "10기수1-02-06",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "기본수학1",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 2,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "10기수1-02-07",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "기본수학1",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "10기수1-02-08",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "기본수학1",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "10기수1-02-09",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "기본수학1",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 2,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "10기수1-03-01",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "기본수학1",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 2,
+      "scoped_conditions": 2,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "10기수1-03-02",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "기본수학1",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 0,
+      "scoped_conditions": 1,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "10기수1-03-03",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "기본수학1",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 0,
+      "scoped_conditions": 1,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "10기수1-04-01",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "기본수학1",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 2,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "10기수1-04-02",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "기본수학1",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 4,
+      "additional_questions": 3,
+      "explanatory_edits": 2,
+      "scoped_conditions": 1,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 4
+      }
+    },
+    {
+      "code": "10기수2-01-01",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "기본수학2",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "10기수2-01-02",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "기본수학2",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "10기수2-01-03",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "기본수학2",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 1,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "10기수2-01-04",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "기본수학2",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 1,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "10기수2-01-05",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "기본수학2",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "10기수2-01-06",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "기본수학2",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 1,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "10기수2-01-07",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "기본수학2",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 6,
+      "additional_questions": 5,
+      "explanatory_edits": 1,
+      "scoped_conditions": 1,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 6
+      }
+    },
+    {
+      "code": "10기수2-02-01",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "기본수학2",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 2,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "10기수2-02-02",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "기본수학2",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "10기수2-02-03",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "기본수학2",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 1,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "10기수2-02-04",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "기본수학2",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 1,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "10기수2-02-05",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "기본수학2",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "10기수2-03-01",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "기본수학2",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 3,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "10기수2-03-02",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "기본수학2",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 2,
+      "scoped_conditions": 1,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "10기수2-03-03",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "기본수학2",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 3,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "10기수2-03-04",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "기본수학2",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 2,
+      "scoped_conditions": 1,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "10기수2-03-05",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "기본수학2",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 2,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12대수01-01",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "대수",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12대수01-02",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "대수",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 2,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12대수01-03",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "대수",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12대수01-04",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "대수",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12대수01-05",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "대수",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 2,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12대수01-06",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "대수",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12대수01-07",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "대수",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12대수01-08",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "대수",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12대수02-01",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "대수",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12대수02-02",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "대수",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12대수02-03",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "대수",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12대수03-01",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "대수",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12대수03-02",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "대수",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12대수03-03",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "대수",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12대수03-04",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "대수",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12대수03-05",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "대수",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 4,
+      "additional_questions": 3,
+      "explanatory_edits": 2,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 4
+      }
+    },
+    {
+      "code": "12대수03-06",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "대수",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12대수03-07",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "대수",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12미적Ⅰ-01-01",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "미적분Ⅰ",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12미적Ⅰ-01-02",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "미적분Ⅰ",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12미적Ⅰ-01-03",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "미적분Ⅰ",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12미적Ⅰ-01-04",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "미적분Ⅰ",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12미적Ⅰ-02-01",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "미적분Ⅰ",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12미적Ⅰ-02-02",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "미적분Ⅰ",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 2,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12미적Ⅰ-02-03",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "미적분Ⅰ",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12미적Ⅰ-02-04",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "미적분Ⅰ",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12미적Ⅰ-02-05",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "미적분Ⅰ",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12미적Ⅰ-02-06",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "미적분Ⅰ",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12미적Ⅰ-02-07",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "미적분Ⅰ",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12미적Ⅰ-02-08",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "미적분Ⅰ",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12미적Ⅰ-02-09",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "미적분Ⅰ",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 2,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12미적Ⅰ-02-10",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "미적분Ⅰ",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12미적Ⅰ-03-01",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "미적분Ⅰ",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12미적Ⅰ-03-02",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "미적분Ⅰ",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12미적Ⅰ-03-03",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "미적분Ⅰ",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12미적Ⅰ-03-04",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "미적분Ⅰ",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12미적Ⅰ-03-05",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "미적분Ⅰ",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12미적Ⅰ-03-06",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "미적분Ⅰ",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12확통01-01",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "확률과 통계",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 2,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12확통01-02",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "확률과 통계",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12확통01-03",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "확률과 통계",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12확통02-01",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "확률과 통계",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12확통02-02",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "확률과 통계",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12확통02-03",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "확률과 통계",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12확통02-04",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "확률과 통계",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12확통02-05",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "확률과 통계",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12확통02-06",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "확률과 통계",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12확통03-01",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "확률과 통계",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 2,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12확통03-02",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "확률과 통계",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12확통03-03",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "확률과 통계",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12확통03-04",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "확률과 통계",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 2,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12확통03-05",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "확률과 통계",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12확통03-06",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "확률과 통계",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12확통03-07",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "확률과 통계",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 2,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12미적Ⅱ-01-01",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "미적분Ⅱ",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12미적Ⅱ-01-02",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "미적분Ⅱ",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12미적Ⅱ-01-03",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "미적분Ⅱ",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12미적Ⅱ-01-04",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "미적분Ⅱ",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12미적Ⅱ-01-05",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "미적분Ⅱ",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12미적Ⅱ-02-01",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "미적분Ⅱ",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12미적Ⅱ-02-02",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "미적분Ⅱ",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12미적Ⅱ-02-03",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "미적분Ⅱ",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12미적Ⅱ-02-04",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "미적분Ⅱ",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 2,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12미적Ⅱ-02-05",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "미적분Ⅱ",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12미적Ⅱ-02-06",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "미적분Ⅱ",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12미적Ⅱ-02-07",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "미적분Ⅱ",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 2,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12미적Ⅱ-02-08",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "미적분Ⅱ",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12미적Ⅱ-02-09",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "미적분Ⅱ",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12미적Ⅱ-02-10",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "미적분Ⅱ",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12미적Ⅱ-02-11",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "미적분Ⅱ",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12미적Ⅱ-03-01",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "미적분Ⅱ",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 3,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12미적Ⅱ-03-02",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "미적분Ⅱ",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12미적Ⅱ-03-03",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "미적분Ⅱ",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12미적Ⅱ-03-04",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "미적분Ⅱ",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12미적Ⅱ-03-05",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "미적분Ⅱ",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12미적Ⅱ-03-06",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "미적분Ⅱ",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12미적Ⅱ-03-07",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "미적분Ⅱ",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12기하01-01",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "기하",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12기하01-02",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "기하",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12기하01-03",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "기하",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12기하01-04",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "기하",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12기하02-01",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "기하",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 5,
+      "additional_questions": 4,
+      "explanatory_edits": 3,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 5
+      }
+    },
+    {
+      "code": "12기하02-02",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "기하",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12기하02-03",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "기하",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12기하02-04",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "기하",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12기하02-05",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "기하",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12기하03-01",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "기하",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 4,
+      "additional_questions": 3,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 4
+      }
+    },
+    {
+      "code": "12기하03-02",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "기하",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12기하03-03",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "기하",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12기하03-04",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "기하",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 4,
+      "additional_questions": 3,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 4
+      }
+    },
+    {
+      "code": "12기하03-05",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "기하",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12경수01-01",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "경제 수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12경수01-02",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "경제 수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12경수01-03",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "경제 수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12경수01-04",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "경제 수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12경수01-05",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "경제 수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 2,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12경수02-01",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "경제 수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12경수02-02",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "경제 수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12경수02-03",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "경제 수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12경수02-04",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "경제 수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12경수02-05",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "경제 수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 2,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12경수02-06",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "경제 수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12경수03-01",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "경제 수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12경수03-02",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "경제 수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12경수03-03",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "경제 수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12경수04-01",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "경제 수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12경수04-02",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "경제 수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12경수04-03",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "경제 수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12경수04-04",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "경제 수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12인수01-01",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "인공지능 수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 2,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12인수01-02",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "인공지능 수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 3,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12인수01-03",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "인공지능 수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12인수02-01",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "인공지능 수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12인수02-02",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "인공지능 수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 2,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12인수02-03",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "인공지능 수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 2,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12인수03-01",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "인공지능 수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12인수03-02",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "인공지능 수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12인수03-03",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "인공지능 수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12인수04-01",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "인공지능 수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12인수04-02",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "인공지능 수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12인수04-03",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "인공지능 수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12인수04-04",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "인공지능 수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12인수05-01",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "인공지능 수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12인수05-02",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "인공지능 수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 2,
+      "additional_questions": 1,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 2
+      }
+    },
+    {
+      "code": "12직수01-01",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "직무 수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12직수01-02",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "직무 수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12직수01-03",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "직무 수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 2,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12직수02-01",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "직무 수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12직수02-02",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "직무 수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12직수02-03",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "직무 수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12직수02-04",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "직무 수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12직수02-05",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "직무 수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 0,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12직수03-01",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "직무 수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12직수03-02",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "직무 수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12직수03-03",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "직무 수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12직수03-04",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "직무 수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12직수03-05",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "직무 수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12직수04-01",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "직무 수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12직수04-02",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "직무 수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12직수04-03",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "직무 수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12직수04-04",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "직무 수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12직수04-05",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "직무 수학",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12수문01-01",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "수학과 문화",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12수문01-02",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "수학과 문화",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12수문01-03",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "수학과 문화",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12수문01-04",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "수학과 문화",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12수문02-01",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "수학과 문화",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12수문02-02",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "수학과 문화",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12수문02-03",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "수학과 문화",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12수문02-04",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "수학과 문화",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12수문03-01",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "수학과 문화",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12수문03-02",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "수학과 문화",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12수문03-03",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "수학과 문화",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12수문03-04",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "수학과 문화",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12수문04-01",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "수학과 문화",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12수문04-02",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "수학과 문화",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12수문04-03",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "수학과 문화",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12수문04-04",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "수학과 문화",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12실통01-01",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "실용 통계",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12실통01-02",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "실용 통계",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12실통01-03",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "실용 통계",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12실통02-01",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "실용 통계",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12실통02-02",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "실용 통계",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12실통02-03",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "실용 통계",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12실통02-04",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "실용 통계",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12실통03-01",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "실용 통계",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12실통03-02",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "실용 통계",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12실통03-03",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "실용 통계",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12실통03-04",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "실용 통계",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12실통04-01",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "실용 통계",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12실통04-02",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "실용 통계",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12수과01-01",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "수학과제 탐구",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12수과01-02",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "수학과제 탐구",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12수과02-01",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "수학과제 탐구",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12수과02-02",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "수학과제 탐구",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12수과02-03",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "수학과제 탐구",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12수과02-04",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "수학과제 탐구",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12수과03-01",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "수학과제 탐구",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12수과03-02",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "수학과제 탐구",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12수과03-03",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "수학과제 탐구",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    },
+    {
+      "code": "12수과03-04",
+      "level": "고등학교",
+      "band": "과목별",
+      "subject": "수학과제 탐구",
+      "matches_revised_manuscript": true,
+      "sections": 12,
+      "questions": 3,
+      "additional_questions": 2,
+      "explanatory_edits": 1,
+      "scoped_conditions": 0,
+      "browser_reading_320px": {
+        "question_context_and_return": "passed",
+        "diagnostic_cards": 3
+      }
+    }
+  ],
+  "browser_verification": {
+    "date": "2026-12-02",
+    "viewport": "320×844",
+    "browser": "Chrome",
+    "scope": "대표 질문, 답, 후속 확인 및 과제 상황을 원장과 비교했다. 진단 절에 연결된 기준과 카드 수, 돌아왔을 때의 초점, 문서 수준의 가로 넘침을 확인했다. 일부 목표에만 적용되는 조건은 각 풀이에서 실제 화면의 목표 제목을 대조했다.",
+    "standards": 435,
+    "diagnostic_cards": 1240,
+    "additional_questions": 805,
+    "partially_scoped_routes": 140,
+    "partially_scoped_conditions": 265,
+    "initial_timeout_rechecks": {
+      "standards": [
+        "10공수2-01-03",
+        "10공수2-02-03",
+        "9수03-16",
+        "9수03-19"
+      ],
+      "routes": 8,
+      "single_page_recheck": "passed"
+    },
+    "human_participants": 0
+  }
+}

@@ -66,6 +66,10 @@ function renderReferences(text) {
  return text.split(/(?=^#{3,4} )/m).map(block => {
   const claim = /^#### (근거 .+)\n\s*([\s\S]*)/.exec(block);
   if (!claim) return markdown(block, {reading: true});
-  return `<details class="analysis-claim"><summary>${esc(claim[1])}</summary>${markdown(claim[2], {reading: true})}</details>`;
+  const [id, role] = claim[1].split(' · ');
+  const support = claim[2].trim().split(/\n\s*\n/)[1] || '';
+  const sentence = support.split(/(?<=[.!?])\s+(?=[가-힣A-Z])/)[0];
+  const title = sentence.length > 115 ? sentence.slice(0, 110).replace(/\s+\S*$/, '') + '…' : sentence;
+  return `<details class="analysis-claim"><summary>${esc([role, title].filter(Boolean).join(' · ') || id)}</summary><p class="meta">${esc(id)}</p>${markdown(claim[2], {reading: true})}</details>`;
  }).join('');
 }

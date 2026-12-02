@@ -43,6 +43,11 @@
 .reading-review { margin-block: 1rem; }
 .task-review { margin: .45rem 0 .7rem; }
 .task-observation .probe-followup { margin-top: .4rem; font-size: .93rem; }
+.reading-entry-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; }
+.question-entry { font-weight: 750; }
+.additional-probes { display: inline-flex; align-items: center; gap: .35rem; margin-top: .65rem; }
+.condition-goals { font-size: .9rem; color: var(--atlas-primary); }
+.reading-method { border-top: 1px solid var(--atlas-line); padding-top: .75rem; }
 .probe-followup strong { color: var(--atlas-primary); font-weight: 650; }
 .task-choices { border-top: 1px solid var(--atlas-line); padding-top: .4rem; margin-top: .25rem; }
 .task-choices:empty { display: none; }
@@ -55,6 +60,9 @@
 .reading-disclosure-body ul { list-style: disc; padding-left: 1.4rem; }
 .reading-disclosure-body > * + h4, .reading-disclosure-body > .text-link { margin-top: .65rem; }
 .reading-disclosure-body a { display: inline-block; }
+.task-context > summary { padding-block: .35rem; }
+.task-context > .reading-disclosure-body { margin-top: 0; padding-bottom: .35rem; }
+.task-context p + p { margin-top: .5rem; }
 .reading-next, .select-range { min-height: 2.65rem; width: fit-content; gap: .4rem; color: var(--atlas-primary); font-weight: 700; font-size: .92rem; }
 .reading-next:hover, .select-range:hover, .journey-map-link:hover, .related-standard h3 a:hover { text-decoration: underline; text-underline-offset: .2em; }
 .journey-section-heading { justify-content: space-between; }
@@ -133,14 +141,15 @@
 @media print {
   .reading-page.journey-page, .compare-page { max-width: none; padding: 0; }
   .journey-return, .journey-map-link, .related-evidence, .related-more, .related-alternatives,
-  .reading-next, .reading-disclosure, .task-choices, .task-picker, .journey-full, .select-range, .comparison-edit { display: none !important; }
+  .reading-entry-actions, .reading-next, .task-choices, .task-picker, .journey-full, .select-range, .comparison-edit { display: none !important; }
   .journey-official, .journey-task, .task-observation, .related-standard { background: white; }
   .journey-heading h1 { margin-block: 3mm; font-size: 19pt; }
   .journey-official, .journey-task, .related-standard { padding: 3mm; border-radius: 0; }
   .journey-official { break-inside: avoid; }
   .journey-official blockquote { font-size: 12pt; }
   .reading-block, .journey-connections { margin-block: 4mm; }
-  .related-items, .task-observation { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 3mm; }
+  .related-items { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 3mm; }
+  .task-observation { gap: 3mm; break-inside: avoid; }
   .related-standard { display: block; break-inside: avoid; }
   .related-standard h3 svg { display: none; }
   .compare-result-list[data-expanded="false"] > li:nth-child(n+4) { display: list-item; }

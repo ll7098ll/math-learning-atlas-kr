@@ -13,7 +13,7 @@ def alternative_record(case):
  return dict(kind='selected_explanatory_route',goal_ids=case['goal_ids'],
   selected_route=route['id'],performance=case['task'],
   decision='이 과제에서 제시한 풀이를 설명 경로로 유지한다. 표·그림·도구로 같은 단계를 확인하는 것은 표현 보조이며 별도 선수 경로로 합치지 않는다.',
-  reason='이 경로는 '+ ' / '.join(route['conditions'])+'를 사용해 '+route['result']+'라는 수행을 확인한다.',
+  reason='이 풀이에서 확인할 수행은 다음과 같다. '+route['result'],
   verification_question=route['diagnostic']['question'],expected=route['diagnostic']['expected'],
   status='authored_route_scope_not_exhaustive_alternatives',reviewer='Codex',date=DATE)
 

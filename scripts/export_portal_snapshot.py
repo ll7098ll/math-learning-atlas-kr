@@ -48,23 +48,34 @@ def verify(output: Path) -> dict:
 
 
 def write_curriculum_index(dist: Path, catalog: dict) -> None:
+    from goal_hierarchy import load_goal_hierarchies
+    from mapping_review_author import changed_targets
+
     structure = json.loads((ROOT / "data/curriculum_structure.json").read_text(encoding="utf-8"))
     reviews = json.loads((ROOT / "data/curriculum_mapping_reviews.json").read_text(encoding="utf-8"))["reviews"]
     if structure["source_sha256"] != catalog["meta"]["sourceSha256"]:
         raise ValueError("Curriculum structure and catalog use different source PDFs.")
     blocks = {block["id"]: block for block in structure["blocks"]}
     codes = {standard["code"] for standard in catalog["standards"]}
+    entries, cases, _ = load_goal_hierarchies(catalog["standards"])
+    by_case = {case["id"]: case for case in cases}
     items = []
     for item in structure["items"]:
         block = blocks[item["block_id"]]
         review = reviews.get(item["source_fingerprint"])
-        linked = review["standard_codes"] if review and review["source_text"] == item["text"] else []
+        if review and (review["source_text"] != item["text"] or changed_targets(review, entries, by_case)):
+            raise ValueError(f"Review the changed curriculum mapping for {item['id']}.")
+        linked = review["standard_codes"] if review else []
+        task = next((by_case[case_id] for case_id in (review or {}).get("case_ids", [])
+                     if by_case[case_id]["standard"] in linked and not by_case[case_id].get("superseded_by_case_ids")), None)
         if not codes.issuperset(item["scope_codes"] + linked):
             raise ValueError(f"Unrecognized curriculum standard in {item['id']}")
         items.append({
             "id": item["id"], "text": item["text"], "subject": block["subject"],
             "domain": block["domain"], "category": block["category"], "page": item["pdf_page"],
             "scopeCodes": item["scope_codes"], "linkedCodes": linked,
+            "mappingReason": review["rationale"] if review else "",
+            "representativeTask": {"id": task["id"], "code": task["standard"], "title": task["title"]} if task else None,
         })
     (dist / "content/curriculum-structure.json").write_text(
         json.dumps({"version": catalog["version"], "items": items}, ensure_ascii=False, separators=(",", ":")) + "\n",
