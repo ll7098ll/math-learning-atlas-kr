@@ -1,19 +1,19 @@
 # 현재 상태와 버전
 
-**2026년 12월 2일(KST)** 로컬에서 성취기준 435개의 상세 화면에 수업 질문 바로가기와 추가 진단으로 가는 링크를 넣었다. 과제 설명 504개를 고쳤고, 과제 조건 옆에는 적용 목표를, 공식 내용 체계 항목에는 연결 이유와 예시 과제를 표시한다. 공개 기록의 판본은 `a2228b0577e7b694`이다. [개편 계획과 대표 사례](CONTENT_REDESIGN_PLAN.md) · [기준별 대조 기록](../data/content_redesign_verification_2026-12-02.json)
+**2026년 12월 2일(KST)** 성취기준 435편의 핵심 해설, 수업 예시와 풀이, 진단 질문, 기대 설명, 후속 활동을 새로 작성해 로컬 포털에 반영했다. 초등학교 121편, 중학교 60편, 고등학교 254편을 모바일 화면에서 대조했다. 두 공개 사이트의 마지막 게시본은 내용 `57129251db5946dc`이다. [수업 원고 재작성 검증](VERIFICATION.md#2026년-12월-2일-435편-수업-원고-재작성-검증) · [이전 공개 화면 개편](CONTENT_REDESIGN_PLAN.md)
 
 ## 로컬 작업본과 공개 사이트
 
 | 구분 | 현재 확인한 값 | 근거 |
 |---|---|---|
-| 로컬 내용 버전 | `57129251db5946dc` | [포털 카탈로그](../site/dist/content/catalog.json) · [기준별 대조](../data/content_redesign_verification_2026-12-02.json) |
-| 로컬 과제 데이터셋 | `86dec852db531d30` | [과제 색인](../site/dist/content/task-pathways-index.json) |
-| 로컬 개념군 데이터셋 | `c38aa0aa7da9d784` | [개념군 색인](../site/dist/content/concept-pathways-index.json) |
-| 가장 최근의 성공 게시 | Sites 버전 **138**, 내용 `a2228b0577e7b694` | [공개 검증](VERIFICATION.md#2026년-11월-27일-연결망-라벨과-위계-화면-공개-검증) |
-| v138 게시 시각 | 2026-11-27 09:05:06 KST | [공개 검증](VERIFICATION.md#2026년-11월-27일-연결망-라벨과-위계-화면-공개-검증) |
-| v138 소스 커밋 | `32b834183fb19131d780cc95a96d2a0ad42a7a1a` | [공개 검증](VERIFICATION.md#2026년-11월-27일-연결망-라벨과-위계-화면-공개-검증) |
-| 로컬 GitHub용 스냅샷 | `57129251db5946dc` | [스냅샷 목록](../site/snapshot.json) |
-| GitHub Pages 공개본 | 내용 `a2228b0577e7b694` · 배포 커밋 `5c6ceb8` | [포털 열기](https://ll7098ll.github.io/math-learning-atlas-kr/) · [Actions](https://github.com/ll7098ll/math-learning-atlas-kr/actions/runs/45914541564) |
+| 로컬 내용 버전 | `cadc99675f4acc1e` | [포털 카탈로그](../site/dist/content/catalog.json) · [수업 원고 집계](../data/revision_coverage.json) |
+| 로컬 과제 데이터셋 | `19f914a1d5a60a41` | [과제 색인](../site/dist/content/task-pathways-index.json) |
+| 로컬 개념군 데이터셋 | `1a3b584436766481` | [개념군 색인](../site/dist/content/concept-pathways-index.json) |
+| 가장 최근의 성공 게시 | Sites 버전 **139**, 내용 `57129251db5946dc` | [공개 검증](VERIFICATION.md#2026년-12월-2일-두-공개-사이트의-개편본-배포-검증) |
+| v139 게시 시각 | 2026-12-02 12:47:20 KST | [공개 검증](VERIFICATION.md#2026년-12월-2일-두-공개-사이트의-개편본-배포-검증) |
+| v139 소스 커밋 | `cea36b8e399c1ddc500167c436f976e9cba84fa8` | [공개 검증](VERIFICATION.md#2026년-12월-2일-두-공개-사이트의-개편본-배포-검증) |
+| 로컬 GitHub용 스냅샷 | `cadc99675f4acc1e` | [스냅샷 목록](../site/snapshot.json) |
+| GitHub Pages 공개본 | 내용 `57129251db5946dc` · 배포 커밋 `78f13be8` | [포털 열기](https://ll7098ll.github.io/math-learning-atlas-kr/) · [Actions](https://github.com/ll7098ll/math-learning-atlas-kr/actions/runs/46804308048) |
 
 로컬 포털에 공통 헤더·푸터와 목차를 적용했고, 기존 학교급별 목록 주소를 현재 탐색기로 연결했다. 기존 공유 주소와 브라우저 복귀를 로컬에서 검사했다. [공통 탐색 검증](VERIFICATION.md#2026년-11월-27일-포털-공통-탐색과-기존-주소-검증)
 
@@ -168,8 +168,8 @@ High 5s 시행 보고서의 추출문 8쪽과 판면 7쪽을 추가 대조했다
 | 출처별 선정 범위 밖 본문·원연구·판본·번역 | 개별 출처의 후속 검토 범위를 유지 |
 | 실제 외부 독립 검토 | 0건 |
 | 익명화한 실제 학생 응답과 수정 후 재확인 | 0건 |
-| 기록지·분포 도구 | 11월 27일 Chrome과 A4 PDF 기록이 있다. 실기기와 실물 인쇄는 확인 전이다. |
-| 교사·예비교사 참여 비교 시험 | 시험 설계와 판정 기준을 마련했다. 참여 결과는 대기 중이다. [비교 시험](CONTENT_REDESIGN_PLAN.md#교사예비교사-비교-시험) |
+| 기록지·분포 도구 | 11월 27일 Chrome과 A4 PDF 기록이 있다. 실기기와 실물 인쇄는 확인 전이다. [검증 기록](VERIFICATION.md#2026년-11월-27일-포털-공통-탐색과-기존-주소-검증) |
+| 교사·예비교사 참여 비교 시험 | 비교 화면과 판정 기준을 준비했다. 사용자 요청에 따라 참여 시험을 후속으로 미뤘다. [비교 시험](CONTENT_REDESIGN_PLAN.md#교사예비교사-비교-시험) |
 
 검토 단위와 근거 기록 양식은 [독립 검토와 학생 검증 목록](독립검토와학생검증목록.md), 문헌별 읽은 범위와 남은 범위는 [문헌 주장별 근거](문헌주장별근거.md)와 [미확보 원문 목록](미확보원문목록.md)을 따른다.
 

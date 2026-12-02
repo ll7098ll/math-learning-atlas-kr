@@ -1,74 +1,105 @@
-# 수학의 연결 지도
+# 초중고 수학 사고 분석과 연결 연구
 
-2022 개정 수학과 교육과정의 **초·중·고 성취기준 435개**를 찾아 읽고, 학년군과 과목을 나란히 비교하는 웹 앱입니다. 공식 성취기준에서 상세 분석, 수업 과제, 개념 연결의 근거까지 이어서 볼 수 있습니다.
+[![Repository checks](https://github.com/ll7098ll/math-learning-atlas-kr/actions/workflows/checks.yml/badge.svg?branch=main)](https://github.com/ll7098ll/math-learning-atlas-kr/actions/workflows/checks.yml)
 
-**[GitHub Pages에서 열기](https://ll7098ll.github.io/math-learning-atlas-kr/)** · [Sites에서 열기](https://math-learning-atlas-kr.gptpro2908176.chatgpt.site/) · [사용자 가이드](docs/USER_GUIDE.md) · [문서 안내](docs/README.md) · [연구·배포 상태](docs/STATUS.md)
+[GitHub Pages에서 포털 열기](https://ll7098ll.github.io/math-learning-atlas-kr/) · [GitHub 공개 저장소](https://github.com/ll7098ll/math-learning-atlas-kr) · [자동 검사와 배포 기록](https://github.com/ll7098ll/math-learning-atlas-kr/actions/workflows/checks.yml)
 
-[![저장소 검사 및 Pages 배포 상태](https://github.com/ll7098ll/math-learning-atlas-kr/actions/workflows/checks.yml/badge.svg?branch=main)](https://github.com/ll7098ll/math-learning-atlas-kr/actions/workflows/checks.yml)
+교육부 고시 제2022-33호 수학과 교육과정을 바탕으로 **435개 성취기준**의 수학적 의미, 세부 사고, 진단 과제와 학교급 사이의 연결을 탐색하는 연구 자료와 정적 웹 포털입니다.
 
-![교육과정 탐색 첫 화면. 학교급을 고르거나 개념·코드를 검색하고, 분수의 학교급 간 연결 예시를 열 수 있다.](docs/images/catalog.jpg)
+공식 교육과정 문장, 자체 분석, 문헌에서 뒷받침하는 범위, 실제 검증 결과를 구별합니다. 화살표는 해당 목표·과제의 조건을 나타내며 모든 학생에게 적용되는 필수 학습 순서나 학습 완료 판정은 아닙니다.
 
-성취기준 435개에서 수업 질문 바로가기와 대표 과제 상황을 열 수 있습니다. 과제 설명 504개를 다듬고 조건별 적용 목표, 공식 내용 체계의 연결 이유, 문헌 주장의 지원 범위를 읽기 쉽게 표시했습니다. [개편 계획](docs/CONTENT_REDESIGN_PLAN.md) · [전수 검증](docs/VERIFICATION.md#2026년-12월-2일-성취기준과-적용-조건-모바일-전수-검증)
+## 현재 버전 — 2026년 12월 2일
 
-## 1분 예시 — 비율 성취기준 따라 읽기
-
-1. [교육과정 탐색](https://ll7098ll.github.io/math-learning-atlas-kr/#view=catalog)에서 `6수02-03`을 검색합니다.
-2. **비율의 분수 소수 백분율 표현**을 열어 공식 문구와 **원문 PDF 33쪽**을 확인합니다. **수업 질문 바로 보기**를 누르면 비교의 기준이 되는 양을 묻는 질문과 답에서 살펴볼 점을 읽을 수 있습니다.
-3. **기준 연결**에서 다른 기준과 이어지는 이유를 읽습니다. **찾아보던 목록으로**를 누르면 원래 검색 결과로 돌아갑니다.
-
-[예시 상세 바로 열기](https://ll7098ll.github.io/math-learning-atlas-kr/#view=standard&code=6%EC%88%9802-03) · [같은 기준의 목표별 위계](https://ll7098ll.github.io/math-learning-atlas-kr/legacy.html#view=hierarchy&scope=all&mode=goals&target=6%EC%88%9802-03)
-
-```mermaid
-flowchart TD
-    Start["교육과정 탐색"] --> Find["학교급 선택 또는 검색"]
-    Find --> Detail["성취기준 상세"]
-    Detail --> Read["공식 원문·핵심 해설·수업 과제"]
-    Detail --> Compare["다른 학년군·과목과 비교"]
-    Detail --> Map["기준 연결"]
-    Detail --> Print["인쇄"]
-```
-
-화살표는 **앱 화면의 이동 경로**를 나타냅니다. 연결 지도에 나타나는 학습 관계를 읽는 방법은 [사용자 가이드](docs/USER_GUIDE.md#4-연결-지도와-수업-과제)를 참고하세요.
-
-## 할 수 있는 일
-
-| 하고 싶은 일 | 어디에서 시작하나요? |
+| 구분 | 확인된 상태 |
 |---|---|
-| 성취기준 코드·개념을 찾거나 공식 내용 체계 항목을 탐색 | [교육과정 탐색](https://ll7098ll.github.io/math-learning-atlas-kr/#view=catalog) |
-| 두 학년군 또는 과목의 성취기준을 나란히 읽기 | [두 범위 비교](https://ll7098ll.github.io/math-learning-atlas-kr/#view=compare) |
-| 선택한 기준의 연결을 따라가고 그 이유 읽기 | [연결 지도](https://ll7098ll.github.io/math-learning-atlas-kr/legacy.html#view=network&scope=all) |
-| 분수나 비례 같은 개념을 학교급별로 비교 | [개념으로 보기](https://ll7098ll.github.io/math-learning-atlas-kr/legacy.html#view=hierarchy&scope=all) |
-| 목표에 필요한 출발 조건, 과제와 대안 경로를 읽기 | [목표별 위계 사용 예시](docs/USER_GUIDE.md#4-연결-지도와-수업-과제) |
-| A4 자료를 만들거나 통계·탐구 도구를 열기 | [인쇄와 탐구 도구](docs/USER_GUIDE.md#5-인쇄와-탐구-도구) |
+| 이 저장소의 포털 스냅샷 | 내용 `cadc99675f4acc1e` · 성취기준 435편의 핵심 해설, 예시 풀이, 진단 질문, 기대 설명, 후속 활동 재작성 [로컬 검증](docs/VERIFICATION.md#2026년-12월-2일-435편-수업-원고-재작성-검증) |
+| Sites 공개본 | v139 · `57129251db5946dc` · 2026-12-02 12:47:20 KST [공개 검증](docs/VERIFICATION.md#2026년-12월-2일-두-공개-사이트의-개편본-배포-검증) |
+| GitHub Pages 공개본 | `78f13be8` · `57129251db5946dc` · 2026-12-02 12:41:47 KST [공개 검증](docs/VERIFICATION.md#2026년-12월-2일-두-공개-사이트의-개편본-배포-검증) |
+| 교육과정 기준 | 제공된 고시 제2022-33호 PDF. 후속 교육과정 개정 여부를 확인했다는 뜻은 아님 |
+| 연구 검증 | 자체 점검·구조 검사 기록 있음. 실제 독립 검토 0건, 학생 반응 검증 0건 |
 
-## 연결 지도에서 이어서 보기
+[기존 Sites 포털](https://math-learning-atlas-kr.gptpro2908176.chatgpt.site) · [저장소 상태와 근거](docs/STATUS.md) · [변경 기록](CHANGELOG.md)
 
-기준을 선택하면 직접 이어진 기준을 한 번에 최대 세 개 보여줍니다. 점을 눌러 다음 기준을 보고, 선을 눌러 연결 이유와 적용 조건을 읽습니다. 지나온 연결은 지도에 남아 앞선 기준에서 다른 갈래를 펼칠 수 있습니다. [분수에서 소수까지 이어진 예시](https://ll7098ll.github.io/math-learning-atlas-kr/legacy.html#view=network&scope=all&node=4%EC%88%9801-12&walk=6%EC%88%9801-10%2C0%3A4%EC%88%9801-09%2C1%3A4%EC%88%9801-12) · [435개 기준 전체 지도](https://ll7098ll.github.io/math-learning-atlas-kr/legacy.html#view=network&scope=all&mapMode=full)
+공개 화면에서는 학교급과 학년군·과목을 고르거나 개념·코드로 검색한 뒤, 기준별 공식 문구와 수업 질문, 적용 조건을 이어 읽을 수 있습니다. [사용자 여정과 개편안](docs/CURRICULUM_UX_JOURNEYS.md) · [로컬 화면 검증](docs/VERIFICATION.md#2026년-11월-26일-포털-전체-화면-개편)
 
-## 자료를 읽는 기준
+최근 문헌 보강에서는 High 5s 효과 논문과 MDRC 관찰 도구를 대조했습니다. 현재 원장에는 문헌 주장 1,073건과 문헌 기반 관찰 과제 1,246개가 있습니다. [변경 범위와 근거](docs/STATUS.md#가장-최근의-내용-변경)
 
-기준은 **교육부 고시 제2022-33호 별책 8 수학과 교육과정**입니다. 상세 화면은 공식 문구와 앱의 자체 해설을 구분해 표시합니다. 개별 경로의 AND는 **그 경로에서 함께 필요한 조건**을 뜻합니다. 대안 경로와 관계의 근거는 해당 과제와 목표의 범위에서 읽으세요.
+포털 수정사항을 배포하려면 `site/dist/`와 그에 대응하는 `site/snapshot.json`을 함께 갱신해 `main`에 올립니다. GitHub Actions가 검사를 거쳐 배포합니다. [갱신 절차](docs/GITHUB.md#github-pages-자동-배포)
 
-콘텐츠 `57129251db5946dc`의 원장에는 성취기준 435개, 하위 목표 870개, 명시적 과제 571개가 있습니다. 571개에는 보존한 이전 설계 1개가 포함됩니다. 문헌 기반 관찰 과제 1,246개는 별도 집계입니다. 독립 검토와 실제 학생 반응 검증은 각각 0건입니다. [집계 원장과 검증 범위](docs/STATUS.md#분석-범위와-현재-집계)
+## 무엇을 볼 수 있나요?
 
-## 로컬에서 실행
+- 학교급 → 학년군·과목 → 영역별 성취기준 검색과 435개 상세 분석
+- 870개 하위 목표의 출발 조건, 후속 활용, 대안 경로와 전체 AND 조건
+- 571개 명시적 과제의 설명, 진단 질문, 기대 수행과 적용 범위
+- 46개 개념군과 2,239개 성취기준 간 관계
+- 원문 대조, 문헌 주장별 근거와 미검증 항목을 구분한 연구 기록
 
-저장소 루트에서 Python 정적 서버를 시작한 뒤 [로컬 포털](http://127.0.0.1:8000)을 엽니다.
+명시적 과제 571개에는 현재 설계 570개와 보존한 이전 설계 1개가 포함됩니다. 목표 연결망에서는 565개 과제, 626개 경로, 1,481개 목표 쌍을 탐색할 수 있습니다. 문헌 기반 관찰 과제는 별도 원장에서 관리합니다.
+
+## 먼저 읽기
+
+| 목적 | 문서 |
+|---|---|
+| 전체 문서 찾기 | [문서 안내](docs/README.md) |
+| 최신 수치·완료 조건 확인 | [현재 상태](docs/STATUS.md), [전체 자료 보완 진행](docs/전체자료보완진행.md) |
+| 연구 원칙 이해 | [연구 계획](docs/연구계획.md), [분석 규칙](docs/분석규칙.md), [분석 양식](docs/성취기준분석양식.md) |
+| 교육과정·분석 탐색 | [초등학교](indexes/초등학교성취기준.md), [중학교](indexes/중학교성취기준.md), [고등학교](indexes/고등학교성취기준.md) |
+| 개발·검증 | [개발 안내](docs/DEVELOPMENT.md), [구조](docs/ARCHITECTURE.md), [데이터 안내](docs/DATA.md) |
+| GitHub 업로드 | [업로드 절차](docs/GITHUB.md), [기여 방법](CONTRIBUTING.md), [자료 이용·권리](docs/RIGHTS.md) |
+| 앞으로 할 작업 | [정비 계획과 후속 과제](docs/ROADMAP.md) |
+
+## 로컬에서 포털 실행
+
+Python 3가 설치된 환경에서 저장소 루트에서 실행합니다. 포털 보기에는 Python 외 패키지나 Node.js 설치가 필요하지 않습니다.
 
 ```sh
 python -m http.server 8000 --bind 127.0.0.1 --directory site/dist
 ```
 
-브라우저가 JSON을 읽을 수 있도록 HTTP 주소로 접속합니다. 서버는 터미널에서 `Ctrl+C`로 종료합니다. 공개 앱은 기존 Sites의 원문 PDF로 연결되며, 로컬에 원문을 준비하는 방법은 별도 안내에서 확인할 수 있습니다. [자료 권리와 원문 준비](docs/RIGHTS.md)
+브라우저에서 <http://127.0.0.1:8000>을 엽니다. `index.html`을 파일로 직접 열면 JSON 자료 요청이 실패할 수 있습니다. 서버는 터미널에서 `Ctrl+C`로 종료합니다.
 
-연결선 범례를 적용한 공개 화면은 Sites v128과 GitHub Pages `e128af8`에서 확인했습니다. [공개 버전과 검증 범위](docs/VERIFICATION.md#2026년-11월-26일-연결선-범례와-기준-표시)
+GitHub Pages의 원문 링크는 기존 공개 포털의 PDF를 엽니다. 로컬에서 원문 PDF를 열려면 파일을 별도로 준비합니다. 원문 확보 위치와 해시는 [자료 이용·권리](docs/RIGHTS.md)를 참고하세요.
 
-## 개발과 기여
+## 저장소 구조
 
-| 찾는 내용 | 문서 |
-|---|---|
-| 파일 위치, 화면과 데이터의 구조 | [구조와 데이터 흐름](docs/ARCHITECTURE.md) · [데이터 안내](docs/DATA.md) |
-| 화면 빌드, 연구 원장 수정과 스냅샷 검사 | [개발과 검증](docs/DEVELOPMENT.md) |
-| `main`에서 GitHub Pages에 배포하기 | [GitHub 배포 안내](docs/GITHUB.md) |
-| 판본과 검증 결과, 주요 변경 | [현재 상태](docs/STATUS.md) · [검증 기록](docs/VERIFICATION.md) · [변경 이력](CHANGELOG.md) |
-| 문구·과제·근거의 문제 제보 | [기여 안내](CONTRIBUTING.md) · [자료 권리](docs/RIGHTS.md) |
+```text
+README.md               프로젝트 입구
+CHANGELOG.md            근거가 확인된 변경 기록
+CONTRIBUTING.md          수정·기여·검증 절차
+SECURITY.md              민감정보 및 취약점 제보 안내
+docs/                   연구·개발·운영 문서
+indexes/                학교급·분석·연결 색인
+analyses/               435개 상세 분석과 통합 사례
+data/                   편집 원본, 검토 원장, 출처, 검증 결과
+scripts/                생성기, 검산, 감사와 저장소 검사
+site/frontend/          교육과정 탐색기와 공통 화면 스타일의 소스
+site/dist/              실행 가능한 포털과 현재 콘텐츠
+site/tests/             포털 모델 검사
+site/snapshot.json      스냅샷 버전·파일 해시·복사 범위
+.github/                CI, 이슈·PR 양식
+```
+
+기존 작업 폴더의 `tmp/pathways-release/`와 `portal/` 아래 과거 사이트들은 별도 Git 이력을 가진 로컬 작업본입니다. 이 저장소에는 임시 아카이브나 중첩 Git 저장소를 넣지 않고 최신 포털을 `site/`로 복사했습니다. 원래 작업본을 수정하거나 삭제하지 않았습니다.
+
+## 검사와 갱신
+
+검증에 사용한 환경은 Python 3.12.14, Node.js 24.14.0입니다. 연구 스크립트의 PDF·이미지 처리가 필요하면 다음 의존성을 설치합니다. 고정 버전은 재현 환경이며 최신 패키지 버전이라는 의미는 아닙니다.
+
+```sh
+python -m pip install -r requirements.txt
+python scripts/check_repository.py
+python scripts/export_portal_snapshot.py --verify
+node site/tests/test_content_objects.mjs
+node site/tests/test_goal_network.mjs
+node site/tests/test_catalog_groups.mjs
+```
+
+자료의 편집 원본은 `data/revisions_*.json`, 목표·조건은 `data/goal_hierarchy_*.json`입니다. 생성된 상세 문서나 해시 파일만 수정하면 다음 생성에서 덮어써질 수 있습니다.
+
+`scripts/run_revision_checks.py`는 원문 자료와 기존 배포 작업본을 사용하는 전체 재생성 명령입니다. GitHub에서 새로 받은 공개 파일만으로 이 명령의 모든 검사를 수행할 수 있는 것은 아닙니다. 필요한 파일, 생성 순서와 검사 범위는 [개발 안내](docs/DEVELOPMENT.md)에 정리했습니다. 일반적인 저장소 점검과 CI는 위 명령을 사용합니다.
+
+## 이용·기여
+
+현재 자체 코드·문서 전체에 적용할 공개 라이선스는 아직 정하지 않았습니다. 외부 문헌과 교육과정의 권리도 각각 구분합니다. 저장소 공개를 재배포·상업적 이용 허가로 해석하지 말고 [자료 이용·권리](docs/RIGHTS.md)를 확인하세요.
+
+내용 오류에는 성취기준 코드, 원문 쪽수, 재현 가능한 반례와 출처를 함께 제시해 주세요. [기여 방법](CONTRIBUTING.md)과 이슈 양식을 사용할 수 있습니다. 실제 학생 자료나 비밀값은 공개 이슈에 넣지 않습니다.

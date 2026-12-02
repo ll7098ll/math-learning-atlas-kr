@@ -9,6 +9,7 @@ globalThis.fetch=async raw=>({ok:true,json:()=>read(decodeURIComponent(String(ra
 globalThis.window={};
 const store=await import('../dist/modules/store.mjs');await store.initialize();
 const catalog=store.catalog,flows=await store.conceptFlows(),connections=await store.connections();
+assert.equal(catalog.meta.classroomManuscripts,435);
 const {renderConceptPathway}=await import('../dist/modules/concept-pathways.mjs');
 const {flowOverview}=await import('../dist/modules/flows.mjs');
 const {standardPage}=await import('../dist/modules/detail.mjs');
@@ -43,12 +44,29 @@ for(const [scope,level,count] of [['e','초등학교',121],['m','중학교',60],
 }
 globalThis.atlasSchoolScope='all';
 const coverage=[];
+const classroomFields=['workedExample','question','expected','followup'];
+const authored=new Map(['summary', ...classroomFields].map(field => [field,new Set()]));
 for(const s of catalog.standards){
  const a=await store.detail(s.code);assert.equal(a.schemaVersion,2,s.code+' must be individually migrated');
  assert.equal(a.sections.length,12,s.code);assert.equal(new Set(a.sections.map(x=>x.id)).size,12);
  assert(a.sections.every(x=>x.body.trim()),s.code);
  assert.deepEqual(a.probes, a.probeObjects.map(probe =>
   ["question","expected","interpretation","followup"].map(field => probe[field] ?? "")), s.code + " diagnostic rows");
+ assert.deepEqual(Object.keys(a.lessonManuscript).sort(),[...classroomFields].sort(),s.code);
+ if(a.revision){
+  assert.equal(a.lead,a.revision.summary,s.code);
+  assert.deepEqual(a.lessonManuscript,a.revision.lessonManuscript,s.code);
+ }
+ assert(a.sections[1].body.includes(a.lead),s.code+' authored summary');
+ for(const [field,section] of [['workedExample',2],['question',7],['expected',7],['followup',8]]){
+  const value=a.lessonManuscript[field];
+  assert(value.trim()&&a.sections[section].body.includes(value),s.code+' '+field);
+  assert(!authored.get(field).has(value),s.code+' duplicate '+field);
+  authored.get(field).add(value);
+ }
+ assert(!authored.get('summary').has(a.lead),s.code+' duplicate summary');
+ authored.get('summary').add(a.lead);
+ assert(a.probeObjects.every(probe=>probe.question!==a.lessonManuscript.question),s.code+' new primary question');
  const html=await standardPage(new URLSearchParams({code:s.code}));assert(!html.includes('undefined'));
  assert.equal((html.match(/class="reading-section"/g)||[]).length,12);
  assert(html.includes(s.statement.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;')));
@@ -61,4 +79,4 @@ const originalCorpus=JSON.parse(await fs.readFile(path.resolve(dist,'../../data/
 const originalIds=new Set(originalCorpus.relations.filter(r=>r.from.startsWith('standard:')&&r.to.startsWith('standard:')).map(r=>r.id));
 const originalRelations=connections.relations.filter(r=>originalIds.has(r.id)&&r.from.startsWith('standard:')&&r.to.startsWith('standard:'));
 assert.equal(originalRelations.length,1518,'all original records retained');assert.deepEqual(new Set(originalRelations.map(r=>r.id)),originalIds);
-console.log(JSON.stringify({status:'pass',standards:coverage.length,scopeConceptStates:states,sourceRelations:originalRelations.length,relations:connections.relations.length,checks:'school isolation, stable cache, unique placement, authored directions, full 12-section corpus, original statements, specific regression cases'}));
+console.log(JSON.stringify({status:'pass',standards:coverage.length,classroomManuscripts:authored.get('summary').size,scopeConceptStates:states,sourceRelations:originalRelations.length,relations:connections.relations.length,checks:'school isolation, stable cache, unique placement, authored directions, full 12-section corpus, individually authored classroom manuscripts, original statements, specific regression cases'}));

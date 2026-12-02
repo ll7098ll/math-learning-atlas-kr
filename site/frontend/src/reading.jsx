@@ -161,7 +161,9 @@ function manuscriptProbes(analysis) {
 }
 
 function ManuscriptTask({ analysis, probes, code, scope }) {
-  const [probe, ...moreProbes] = probes;
+  const lesson = analysis.lessonManuscript;
+  const probe = lesson || probes[0];
+  const moreProbes = lesson ? probes : probes.slice(1);
   const task = analysis.revision?.task || analysis.task;
   const paragraphs = task?.split(/\n\s*\n/).filter(Boolean) || [];
   const observations = analysis.stepObjects?.filter((item) => item.observable) || [];
@@ -178,14 +180,21 @@ function ManuscriptTask({ analysis, probes, code, scope }) {
   return <>
     {probe ? <div className="task-observation">
       <div><h3>학생에게 물어볼 질문</h3><p>{probe.question}</p></div>
-      {taskContext}
+      {!lesson && taskContext}
       <div><h3>답에서 살펴볼 점</h3><p>{probe.expected}</p></div>
       {probe.followup && <div><h3>후속 확인</h3><p>{probe.followup}</p></div>}
     </div> : <>{taskContext}{observation && <div className="task-observation"><div><h3>학생이 할 수 있는지 확인할 것</h3><p>{observation}</p></div></div>}</>}
     <p className="task-review">{analysis.validated ? "학생 반응을 확인한 기록 있음" : "학생 반응은 아직 확인하지 않음"}</p>
-    <details className="reading-disclosure print-reading-details">
-      <summary>{example?.methods?.length > 1 ? "두 풀이 방법과 적용 조건" : "예시 풀이와 답의 해석"}</summary>
+    {lesson && <details className="reading-disclosure print-reading-details">
+      <summary>수업 예시와 풀이</summary>
       <div className="reading-disclosure-body">
+        {lesson.workedExample.split(/\n\s*\n/).map((paragraph, index) => <p key={index}>{paragraph}</p>)}
+      </div>
+    </details>}
+    <details className="reading-disclosure print-reading-details">
+      <summary>{lesson ? "다른 과제의 풀이와 조건" : example?.methods?.length > 1 ? "두 풀이 방법과 적용 조건" : "예시 풀이와 답의 해석"}</summary>
+      <div className="reading-disclosure-body">
+        {lesson && paragraphs.map((paragraph, index) => <p key={index}>{paragraph}</p>)}
         {probe?.interpretation && <><h4>답의 가능한 해석</h4><p>{probe.interpretation}</p></>}
         {solution && <><h4>예시 풀이</h4><p>{solution}</p></>}
         {conditions.length > 0 && <><h4>이 과제의 적용 조건</h4>
@@ -213,7 +222,7 @@ function TaskReading({ data, analysis, request, analysisRequest, scope, code, pa
   const cases = (data?.cases || []).filter((item) => item.standard === code);
   const activeCases = cases.filter((item) => !item.superseded_by_case_ids?.length);
   const probes = manuscriptProbes(analysis);
-  const hasManuscript = !!(analysis?.revision?.task || analysis?.task || probes.length);
+  const hasManuscript = !!(analysis?.lessonManuscript || analysis?.revision?.task || analysis?.task || probes.length);
   const explicit = !!(requestedCase || requestedRoute || (analysis && !hasManuscript));
   const task = requestedCase ? cases.find((item) => item.id === requestedCase)
     : requestedRoute ? activeCases.find((item) => item.routes.some((r) => r.id === requestedRoute)) : activeCases[0];

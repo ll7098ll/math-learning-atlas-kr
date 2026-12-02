@@ -231,7 +231,15 @@ def apply(analyses,inventory,relations):
    sections=[{'id':id,'title':title,'body':body[i]} for i,(id,title) in enumerate(zip(IDS,TITLES))]
   else:
    report.append({'code':code,'status':'개별 재작성 대기'});continue
-  # Both JSON interfaces expose the current manuscript's diagnosis.
+  lesson=rev.get('lessonManuscript')
+  if lesson:
+   assert set(lesson)=={'workedExample','question','expected','followup'},code
+   assert all(isinstance(value,str) and value.strip() for value in lesson.values()),code
+   a['lessonManuscript']=lesson
+   sections[2]['body']='### 수업 예시와 풀이\n\n'+lesson['workedExample']+'\n\n### 함께 살펴볼 과제\n\n'+sections[2]['body']
+   sections[7]['body']='### 학생에게 물어볼 질문\n\n'+lesson['question']+'\n\n### 답에서 살펴볼 점\n\n'+lesson['expected']+'\n\n### 다른 진단 질문\n\n'+sections[7]['body']
+   sections[8]['body']='### 답을 듣고 이어 갈 활동\n\n'+lesson['followup']+'\n\n'+sections[8]['body']
+  # The authored diagnostic is separate from the existing diagnostic bank.
   a['probes'] = [[probe.get(key, '') for key in PROBE_FIELDS] for probe in a['probeObjects']]
   sections[2]['body']+='\n\n'+render_goal_tasks(goal_entries[code], by_case, code)
   for mapping in activity_extensions.get(code,[]):
@@ -248,8 +256,8 @@ def apply(analyses,inventory,relations):
   manuscript = ROOT / 'analyses' / f'{code}.md'
   if not manuscript.exists() or manuscript.read_text(encoding='utf-8') != a['markdown']:
    manuscript.write_text(a['markdown'], encoding='utf-8')
-  report.append({'code':code,'status':'초기 상세 보존' if code in PILOTS else '개별 보강 초안','internalRelations':len(internal),'independentReview':False,'studentValidated':False})
- result={'schemaVersion':2,'standards':len(by),'individually_revised':len([c for c in revisions if c not in PILOTS]),'initial_preserved':3,'entries':report}
+  report.append({'code':code,'status':'초기 상세 보존' if code in PILOTS else '개별 보강 초안','classroomManuscript':bool(lesson),'internalRelations':len(internal),'independentReview':False,'studentValidated':False})
+ result={'schemaVersion':2,'standards':len(by),'individually_revised':len([c for c in revisions if c not in PILOTS]),'initial_preserved':3,'classroom_manuscripts':sum(row.get('classroomManuscript',False) for row in report),'entries':report}
  (ROOT/'data/revision_coverage.json').write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf-8')
  (ROOT/'data/revised_relations.json').write_text(json.dumps({'relations':enriched},ensure_ascii=False,indent=2),encoding='utf-8')
  return enriched
