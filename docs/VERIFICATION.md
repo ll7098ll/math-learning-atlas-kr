@@ -1,5 +1,16 @@
 # 문서 정비 검증 기록
 
+## 2026년 12월 2일 435편 재작성본 공개 검증
+
+GitHub Pages와 Sites의 공개 배포에서 콘텐츠 판본 `cadc99675f4acc1e`을 확인했다. 성취기준 435편의 상세 JSON을 포함해 GitHub Pages 파일 1,424개와 Sites 파일 1,425개의 바이트를 로컬 스냅샷 SHA-256과 대조했다. GitHub Pages의 원문 PDF 링크 치환이 적용된 6개 파일은 게시 규칙을 적용한 예상값으로 확인했다. Sites에서 호스팅 서비스가 스크립트를 추가한 HTML 4개는 해당 스크립트를 제외한 바이트를 대조했다. [GitHub Pages](https://ll7098ll.github.io/math-learning-atlas-kr/) · [Sites](https://math-learning-atlas-kr.gptpro2908176.chatgpt.site/)
+
+| 공개본 | 게시 결과 |
+|---|---|
+| GitHub Pages | `e2170452bcb87530b76c3c72f285a4d51b2e014c` · 2026-12-02 16:24:27 KST [Actions](https://github.com/ll7098ll/math-learning-atlas-kr/actions/runs/46832180645) |
+| Sites | v140 · `f4bc1bdb5abdd656068f489a76e730a2da88206c` · 2026-12-02 16:27:37 KST [포털](https://math-learning-atlas-kr.gptpro2908176.chatgpt.site/) |
+
+두 주소에서 Chrome 320px, 390px, 1440px로 초등·중등·고등 대표 기준 7편의 핵심 해설, 진단 질문, 기대 설명, 후속 활동과 펼친 예시 풀이를 대조했다. 수업 질문 바로가기와 추가 진단에서 돌아왔을 때의 키보드 초점을 확인했다. 확인한 화면에 가로 넘침은 없었다. 교사·예비교사 비교 시험은 후속 일정이다. [로컬 전수 검증](#2026년-12월-2일-435편-수업-원고-재작성-검증)
+
 ## 2026년 12월 2일 435편 수업 원고 재작성 검증
 
 내용 `cadc99675f4acc1e`의 성취기준 전체를 대상으로 초등학교 121편, 중학교 60편, 고등학교 254편에서 새 핵심 해설과 수업 예시·풀이, 진단 질문, 기대 설명, 후속 활동을 확인했다. 원본 JSON 6개와 생성된 Markdown 원고 435편, 포털 상세 JSON 435개를 대조했다. 성취기준 공식 원문, 기존 진단 질문 1,240개, 과제 조건·경로, 관계 내용과 정해진 문헌 해석 범위가 보존됐다. 새 질문 435개를 더해 상세 원고에서 확인할 수 있는 진단 질문은 총 1,675개다. [원고 집계](../data/revision_coverage.json) · [스냅샷 목록](../site/snapshot.json)
