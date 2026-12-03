@@ -1,5 +1,11 @@
 # 문서 정비 검증 기록
 
+## 2026년 12월 3일 상세 분석 435편 GitHub Pages 공개 검증
+
+GitHub `main`의 원본 JSON 6개, Markdown 원고 435편과 파일 해시를 대조했다. GitHub Pages에서 받은 상세 JSON 435개가 SHA-256 기준으로 저장소의 배포 파일 및 로컬 스냅샷과 모두 일치했다. 공개 판본은 `a79a38d8e3d76126`이다. 배포 커밋 `f37fdab1169dcae5007a093b1cd986156f1c40f8`의 GitHub Actions 검증과 게시가 2026-12-03 13:10:44 KST에 끝났다. [GitHub Actions](https://github.com/ll7098ll/math-learning-atlas-kr/actions/runs/47033081508) · [공개 포털](https://ll7098ll.github.io/math-learning-atlas-kr/)
+
+Chrome의 320px, 390px, 1440px 화면에서 초등·중학교·고등학교 대표 기준 7편을 열었다. 요약과 전체 상세 분석 화면에서 새 논증, 학생 응답 해석, 기존 근거 절을 확인했다. [로컬 대조](#2026년-12월-3일-상세-분석-435편-본문-개편-검증)
+
 ## 2026년 12월 3일 상세 분석 435편 본문 개편 검증
 
 초등학교 121편, 중학교 60편, 고등학교 254편의 상세 분석을 판본 `a79a38d8e3d76126`에 반영했다. 원본 JSON의 기준별 논증과 학생 응답 해석을 생성된 Markdown과 상세 JSON에서 대조했다. 435편에서 공식 문구와 근거 절이 이전 판본과 일치했고, 상세 본문은 기준마다 10개 절이 바뀌었다. [원고 집계](../data/revision_coverage.json)

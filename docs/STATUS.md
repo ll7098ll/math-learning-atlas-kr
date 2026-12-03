@@ -15,7 +15,7 @@
 | v140 게시 시각 | 2026-12-02 16:27:37 KST | [공개 검증](VERIFICATION.md#2026년-12월-2일-435편-재작성본-공개-검증) |
 | v140 소스 커밋 | `f4bc1bdb5abdd656068f489a76e730a2da88206c` | [공개 검증](VERIFICATION.md#2026년-12월-2일-435편-재작성본-공개-검증) |
 | 로컬 GitHub용 스냅샷 | `a79a38d8e3d76126` | [스냅샷 목록](../site/snapshot.json) |
-| GitHub Pages 공개본 | 내용 `cadc99675f4acc1e` · 최초 배포 커밋 `e2170452` | [포털 열기](https://ll7098ll.github.io/math-learning-atlas-kr/) · [Actions](https://github.com/ll7098ll/math-learning-atlas-kr/actions/runs/46832180645) |
+| GitHub Pages 공개본 | 내용 `a79a38d8e3d76126` · 배포 커밋 `f37fdab1` | [포털 열기](https://ll7098ll.github.io/math-learning-atlas-kr/) · [Actions](https://github.com/ll7098ll/math-learning-atlas-kr/actions/runs/47033081508) |
 
 로컬 포털에 공통 헤더·푸터와 목차를 적용했고, 기존 학교급별 목록 주소를 현재 탐색기로 연결했다. 기존 공유 주소와 브라우저 복귀를 로컬에서 검사했다. [공통 탐색 검증](VERIFICATION.md#2026년-11월-27일-포털-공통-탐색과-기존-주소-검증)
 
