@@ -120,6 +120,7 @@ def main():
                  'standards': len(standards), 'elements': len(load('elements')['elements']),
                  'individualRevisionDrafts': sum(a.get('schemaVersion') == 2 for a in analyses.values()),
                  'classroomManuscripts': sum(bool(a.get('lessonManuscript')) for a in analyses.values()),
+                 'analysisManuscripts': sum(bool(a.get('analysisManuscript')) for a in analyses.values()),
                  'standardConnections': len(standard_edges), 'reviewed': sum(a['status'] == '검토 완료' for a in analyses.values()), 'studentValidated': sum(a['validated'] is True for a in analyses.values())},
         'standards': standards, 'analyses': analyses, 'families': details['families'],
         'elements': load('elements')['elements'], 'relations': relations, 'sources': load('sources'),

@@ -1,18 +1,20 @@
 # 현재 상태와 버전
 
+**2026년 12월 3일(KST)** 성취기준 435편의 상세 분석 본문을 개편했다. 기준마다 개념이 성립하는 이유와 학생의 응답을 해석할 새 문단을 작성하고, 풀이와 검산, 사고 요소, 표현, 후속 활동, 기준 간 관계를 읽는 순서로 다시 구성했다. 공식 문구와 근거 절, 과제 적용 범위와 검토 이력을 함께 대조했다. [전수 대조](VERIFICATION.md#2026년-12월-3일-상세-분석-435편-본문-개편-검증)
+
 **2026년 12월 2일(KST)** 성취기준 435편의 핵심 해설, 수업 예시와 풀이, 진단 질문, 기대 설명, 후속 활동을 새로 작성해 로컬 포털에 반영했다. 초등학교 121편, 중학교 60편, 고등학교 254편을 모바일 화면에서 대조했다. 두 공개 사이트에도 같은 판본 `cadc99675f4acc1e`을 배포하고 파일과 화면을 확인했다. [수업 원고 재작성 검증](VERIFICATION.md#2026년-12월-2일-435편-수업-원고-재작성-검증) · [이전 공개 화면 개편](CONTENT_REDESIGN_PLAN.md)
 
 ## 로컬 작업본과 공개 사이트
 
 | 구분 | 현재 확인한 값 | 근거 |
 |---|---|---|
-| 로컬 내용 버전 | `cadc99675f4acc1e` | [포털 카탈로그](../site/dist/content/catalog.json) · [수업 원고 집계](../data/revision_coverage.json) |
-| 로컬 과제 데이터셋 | `19f914a1d5a60a41` | [과제 색인](../site/dist/content/task-pathways-index.json) |
-| 로컬 개념군 데이터셋 | `1a3b584436766481` | [개념군 색인](../site/dist/content/concept-pathways-index.json) |
+| 로컬 내용 버전 | `a79a38d8e3d76126` | [포털 카탈로그](../site/dist/content/catalog.json) · [원고 집계](../data/revision_coverage.json) |
+| 로컬 과제 데이터셋 | `5516b88d6d2c13c9` | [과제 색인](../site/dist/content/task-pathways-index.json) |
+| 로컬 개념군 데이터셋 | `6462d6d9aea823a8` | [개념군 색인](../site/dist/content/concept-pathways-index.json) |
 | 가장 최근의 성공 게시 | Sites 버전 **140**, 내용 `cadc99675f4acc1e` | [공개 검증](VERIFICATION.md#2026년-12월-2일-435편-재작성본-공개-검증) |
 | v140 게시 시각 | 2026-12-02 16:27:37 KST | [공개 검증](VERIFICATION.md#2026년-12월-2일-435편-재작성본-공개-검증) |
 | v140 소스 커밋 | `f4bc1bdb5abdd656068f489a76e730a2da88206c` | [공개 검증](VERIFICATION.md#2026년-12월-2일-435편-재작성본-공개-검증) |
-| 로컬 GitHub용 스냅샷 | `cadc99675f4acc1e` | [스냅샷 목록](../site/snapshot.json) |
+| 로컬 GitHub용 스냅샷 | `a79a38d8e3d76126` | [스냅샷 목록](../site/snapshot.json) |
 | GitHub Pages 공개본 | 내용 `cadc99675f4acc1e` · 최초 배포 커밋 `e2170452` | [포털 열기](https://ll7098ll.github.io/math-learning-atlas-kr/) · [Actions](https://github.com/ll7098ll/math-learning-atlas-kr/actions/runs/46832180645) |
 
 로컬 포털에 공통 헤더·푸터와 목차를 적용했고, 기존 학교급별 목록 주소를 현재 탐색기로 연결했다. 기존 공유 주소와 브라우저 복귀를 로컬에서 검사했다. [공통 탐색 검증](VERIFICATION.md#2026년-11월-27일-포털-공통-탐색과-기존-주소-검증)

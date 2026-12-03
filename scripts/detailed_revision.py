@@ -84,6 +84,112 @@ def render_goal_tasks(entry, by_case, code):
   lines.append('')
  return '\n'.join(lines).rstrip()
 
+def chapter(heading, text):
+ return f'### {heading}\n\n{text}'
+
+def render_relation_arguments(records, code):
+ if not records:
+  return '현재 분석 범위에서 근거를 제시한 연결은 없습니다.'
+ labels = {'generalizes':'의미 확장', 'requires_for_task':'과제별 필요 조건',
+           'meaning_connection':'의미 연결', 'contrasts':'대조'}
+ review_labels = {'self_checked':'수학적 자체 점검 초안', 'candidate':'검토 후보'}
+ entries = []
+ literature = []
+ for record in records:
+  source = record['from'].removeprefix('standard:')
+  target = record['to'].removeprefix('standard:')
+  other = target if source == code else source
+  title = f"[{other}]({other}.md) · {labels.get(record['type'], record['type'])}"
+  paragraphs = [f"**{source}에서 {target}으로** · {review_labels.get(record.get('review_state'), '기존 분석 초안')}",
+                record['rationale']]
+  if record.get('condition_scope_note'):
+   paragraphs.append(record['condition_scope_note'])
+  for key, label in [('conditions', '성립 조건'), ('additional_learning', '이어지는 탐구')]:
+   if record.get(key):
+    paragraphs.extend([f'**{label}**', bullets(as_list(record[key]))])
+  for key, label in [('diagnostic', '확인 질문'), ('expected_response', '기대 설명'), ('limit', '해석 한계')]:
+   if record.get(key) and (key != 'expected_response' or record.get('analysis_review_evidence')):
+    paragraphs.append(f'**{label}** {record[key]}')
+  entries.append(chapter(title, '\n\n'.join(paragraphs)))
+  for note in record.get('literature_context', []):
+   literature.append(f"{record['id']} · [{note['claim_id']}]({note['url']}) · {note['role']}. {note['finding']} {note['limit']}")
+ if literature:
+  entries.append(chapter('관계별 문헌 대조', bullets(literature)))
+ return '\n\n'.join(entries)
+
+
+def compose_analysis_body(sections, analysis, revision, goal_entry, *, pilot):
+ """Connect the authored interpretation to the exact tasks and evidence it explains."""
+ manuscript = revision['analysisManuscript']
+ assert set(manuscript) == {'reasoning', 'diagnosticInterpretation'}
+ assert all(isinstance(text, str) and text.strip() for text in manuscript.values())
+ by_id = {section['id']: section for section in sections}
+ analysis['analysisManuscript'] = manuscript
+
+ def write(section_id, *paragraphs):
+  by_id[section_id]['body'] = '\n\n'.join(paragraph for paragraph in paragraphs if paragraph)
+
+ goals = goal_entry['goals']
+ write('meaning', analysis['lead'], chapter('이 기준에서 확인할 수행',
+       bullets([goal['title']+' · '+goal['success'] for goal in goals])))
+
+ # The original pilot text is a traceable case record, including its formulas and tables.
+ prior_meaning = by_id['mathematics']['body'] if pilot else prose(revision['mathematicalMeaning'])
+ conditions = revision.get('conditions') or revision.get('readingExample', {}).get('conditions')
+ write('mathematics',
+       chapter('개념이 성립하는 이유', manuscript['reasoning']),
+       chapter('이 풀이에서 지켜야 할 조건', bullets(conditions)) if conditions else '',
+       chapter('수학적 설명과 사례', prior_meaning),
+       chapter('교육과정에서 다루는 범위', analysis['limit']))
+
+ reasoning_blocks = []
+ for step in analysis['stepObjects']:
+  conditions_text = prose(step.get('conditions'))
+  reasoning_blocks.append(chapter(step['label'], '\n\n'.join(filter(None, [
+   step['meaning'],
+   step.get('reason'),
+   '**답이나 풀이에서 확인할 것** '+step['observable'],
+   '**확인에 필요한 조건** '+conditions_text if conditions_text else '',
+  ]))))
+ if pilot:
+  reasoning_blocks.append(chapter('처음 기록한 사고와 수행', by_id['thinking']['body']))
+ write('thinking', *reasoning_blocks)
+
+ if not pilot:
+  write('task', chapter('무엇을 알아내는 과제인가', prose(revision.get('task') or analysis['task'])),
+        chapter('풀이에서 확인할 결과', analysis['stepObjects'][-1]['observable']),
+        table(['하위 목표','별도로 구성할 사고','확인 과제'], analysis['subgoals'])
+        if analysis.get('subgoals') else '')
+  solution = prose(revision['taskSolution'])
+  alternatives = [prose(item) for item in revision['paths'] if prose(item).strip() != solution.strip()]
+  write('paths',
+        chapter('대표 과제의 풀이와 검산', solution),
+        render_branches(revision['branchAnalyses']) if revision.get('branchAnalyses') else '',
+        *(chapter('다른 설명 경로 '+str(index), method)
+          for index, method in enumerate(alternatives, 1)))
+  write('representations', chapter('그림과 기호에서 짝지을 정보',
+        '\n\n'.join(prose(item) for item in revision['representations'])))
+ else:
+  write('task', chapter('처음 살펴볼 과제', by_id['task']['body']))
+  write('paths', chapter('이 과제의 풀이', prose(revision['taskSolution'])), by_id['paths']['body'])
+  write('representations', chapter('표현을 바꾸어도 지켜야 할 조건', bullets(conditions or [])),
+        by_id['representations']['body'])
+
+ diagnosis = [chapter('학생의 설명을 어떻게 읽을까', manuscript['diagnosticInterpretation'])]
+ for index, probe in enumerate(analysis['probeObjects'], 1):
+  response_labels = (
+   ('expected', '기대하는 설명'), ('interpretation', '응답에서 살펴볼 점'), ('followup', '이어 물을 질문'),
+  )
+  response = [f'**{label}** {probe[key]}' for key, label in response_labels if probe.get(key)]
+  diagnosis.append(chapter('보충 질문 '+str(index), '\n\n'.join([probe['question'], *response])))
+ if pilot:
+  diagnosis.append(by_id['diagnosis']['body'])
+ write('diagnosis', *diagnosis)
+ activity = chapter('응답을 바탕으로 이어 갈 활동',
+       '\n\n'.join(prose(item) for item in revision['feedback']))
+ write('activities', activity, by_id['activities']['body'] if pilot else '')
+
+
 def apply(analyses,inventory,relations):
  from literature_review import load_registry,notes_for
  from hierarchy_review import analysis_review_record
@@ -231,6 +337,13 @@ def apply(analyses,inventory,relations):
    sections=[{'id':id,'title':title,'body':body[i]} for i,(id,title) in enumerate(zip(IDS,TITLES))]
   else:
    report.append({'code':code,'status':'개별 재작성 대기'});continue
+  if rev.get('analysisManuscript'):
+   compose_analysis_body(sections, a, rev, goal_entries[code], pilot=code in PILOTS)
+   sections[9]['body'] = render_relation_arguments(internal, code)
+   if code in PILOTS:
+    sections[10]['body'] += '\n\n'+chapter('관계별 설명', render_relation_arguments(external, code))
+   else:
+    sections[10]['body'] = render_relation_arguments(external, code)
   lesson=rev.get('lessonManuscript')
   if lesson:
    assert set(lesson)=={'workedExample','question','expected','followup'},code
@@ -256,8 +369,8 @@ def apply(analyses,inventory,relations):
   manuscript = ROOT / 'analyses' / f'{code}.md'
   if not manuscript.exists() or manuscript.read_text(encoding='utf-8') != a['markdown']:
    manuscript.write_text(a['markdown'], encoding='utf-8')
-  report.append({'code':code,'status':'초기 상세 보존' if code in PILOTS else '개별 보강 초안','classroomManuscript':bool(lesson),'internalRelations':len(internal),'independentReview':False,'studentValidated':False})
- result={'schemaVersion':2,'standards':len(by),'individually_revised':len([c for c in revisions if c not in PILOTS]),'initial_preserved':3,'classroom_manuscripts':sum(row.get('classroomManuscript',False) for row in report),'entries':report}
+  report.append({'code':code,'status':'초기 상세 보존' if code in PILOTS else '개별 보강 초안','classroomManuscript':bool(lesson),'analysisManuscript':bool(a.get('analysisManuscript')),'internalRelations':len(internal),'independentReview':False,'studentValidated':False})
+ result={'schemaVersion':2,'standards':len(by),'individually_revised':len([c for c in revisions if c not in PILOTS]),'initial_preserved':3,'classroom_manuscripts':sum(row.get('classroomManuscript',False) for row in report),'analysis_manuscripts':sum(row.get('analysisManuscript',False) for row in report),'entries':report}
  (ROOT/'data/revision_coverage.json').write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf-8')
  (ROOT/'data/revised_relations.json').write_text(json.dumps({'relations':enriched},ensure_ascii=False,indent=2),encoding='utf-8')
  return enriched

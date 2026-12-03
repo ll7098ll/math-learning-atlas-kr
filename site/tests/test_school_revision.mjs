@@ -10,6 +10,7 @@ globalThis.window={};
 const store=await import('../dist/modules/store.mjs');await store.initialize();
 const catalog=store.catalog,flows=await store.conceptFlows(),connections=await store.connections();
 assert.equal(catalog.meta.classroomManuscripts,435);
+assert.equal(catalog.meta.analysisManuscripts,435);
 const {renderConceptPathway}=await import('../dist/modules/concept-pathways.mjs');
 const {flowOverview}=await import('../dist/modules/flows.mjs');
 const {standardPage}=await import('../dist/modules/detail.mjs');
@@ -46,6 +47,7 @@ globalThis.atlasSchoolScope='all';
 const coverage=[];
 const classroomFields=['workedExample','question','expected','followup'];
 const authored=new Map(['summary', ...classroomFields].map(field => [field,new Set()]));
+const detailedFields=new Map([['reasoning',new Set()],['diagnosticInterpretation',new Set()]]);
 for(const s of catalog.standards){
  const a=await store.detail(s.code);assert.equal(a.schemaVersion,2,s.code+' must be individually migrated');
  assert.equal(a.sections.length,12,s.code);assert.equal(new Set(a.sections.map(x=>x.id)).size,12);
@@ -67,8 +69,22 @@ for(const s of catalog.standards){
  assert(!authored.get('summary').has(a.lead),s.code+' duplicate summary');
  authored.get('summary').add(a.lead);
  assert(a.probeObjects.every(probe=>probe.question!==a.lessonManuscript.question),s.code+' new primary question');
+ const sections=new Map(a.sections.map(section=>[section.id,section.body]));
+ for(const [field,section] of [['reasoning','mathematics'],['diagnosticInterpretation','diagnosis']]){
+  const paragraph=a.analysisManuscript[field];
+  assert(paragraph.trim() && sections.get(section).includes(paragraph),s.code+' '+field);
+  assert(!detailedFields.get(field).has(paragraph),s.code+' duplicate '+field);
+  detailedFields.get(field).add(paragraph);
+ }
+ for(const p of a.probeObjects){
+  for(const value of [p.question,p.expected,p.interpretation,p.followup].filter(Boolean)){
+   assert(sections.get('diagnosis').includes(value),s.code+' missing prior diagnostic material');
+  }
+ }
  const html=await standardPage(new URLSearchParams({code:s.code}));assert(!html.includes('undefined'));
  assert.equal((html.match(/class="reading-section"/g)||[]).length,12);
+ assert(html.includes('개념이 성립하는 이유'));
+ assert(html.includes('학생의 설명을 어떻게 읽을까'));
  assert(html.includes(s.statement.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;')));
  coverage.push(s.code);
 }
@@ -79,4 +95,4 @@ const originalCorpus=JSON.parse(await fs.readFile(path.resolve(dist,'../../data/
 const originalIds=new Set(originalCorpus.relations.filter(r=>r.from.startsWith('standard:')&&r.to.startsWith('standard:')).map(r=>r.id));
 const originalRelations=connections.relations.filter(r=>originalIds.has(r.id)&&r.from.startsWith('standard:')&&r.to.startsWith('standard:'));
 assert.equal(originalRelations.length,1518,'all original records retained');assert.deepEqual(new Set(originalRelations.map(r=>r.id)),originalIds);
-console.log(JSON.stringify({status:'pass',standards:coverage.length,classroomManuscripts:authored.get('summary').size,scopeConceptStates:states,sourceRelations:originalRelations.length,relations:connections.relations.length,checks:'school isolation, stable cache, unique placement, authored directions, full 12-section corpus, individually authored classroom manuscripts, original statements, specific regression cases'}));
+console.log(JSON.stringify({status:'pass',standards:coverage.length,classroomManuscripts:authored.get('summary').size,analysisManuscripts:detailedFields.get('reasoning').size,scopeConceptStates:states,sourceRelations:originalRelations.length,relations:connections.relations.length,checks:'school isolation, stable cache, unique placement, authored directions, full 12-section corpus, individual reasoning and diagnosis, original statements and question bank, specific regression cases'}));

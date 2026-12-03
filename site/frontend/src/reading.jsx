@@ -162,6 +162,7 @@ function manuscriptProbes(analysis) {
 
 function ManuscriptTask({ analysis, probes, code, scope }) {
   const lesson = analysis.lessonManuscript;
+  const interpretation = analysis.analysisManuscript?.diagnosticInterpretation;
   const probe = lesson || probes[0];
   const moreProbes = lesson ? probes : probes.slice(1);
   const task = analysis.revision?.task || analysis.task;
@@ -190,6 +191,10 @@ function ManuscriptTask({ analysis, probes, code, scope }) {
       <div className="reading-disclosure-body">
         {lesson.workedExample.split(/\n\s*\n/).map((paragraph, index) => <p key={index}>{paragraph}</p>)}
       </div>
+    </details>}
+    {interpretation && <details className="reading-disclosure print-reading-details">
+      <summary>학생의 설명을 읽는 기준</summary>
+      <div className="reading-disclosure-body"><p>{interpretation}</p></div>
     </details>}
     <details className="reading-disclosure print-reading-details">
       <summary>{lesson ? "다른 과제의 풀이와 조건" : example?.methods?.length > 1 ? "두 풀이 방법과 적용 조건" : "예시 풀이와 답의 해석"}</summary>
@@ -403,10 +408,13 @@ export function Detail({ catalog, params, go, returnTo, onOpen }) {
       <div className="reading-section-title"><h2 id="meaning-title" tabIndex={-1}>핵심 의미</h2><span>자체 해설</span></div>
       {analysis ? <>
         <p>{analysis.lead || analysis.idea}</p>
-        {analysis.revision?.mathematicalMeaning && analysis.revision.mathematicalMeaning !== (analysis.lead || analysis.idea) &&
+        {(analysis.analysisManuscript?.reasoning || analysis.revision?.mathematicalMeaning) &&
           <details className="reading-disclosure print-reading-details">
             <summary>수학적 의미와 성립 조건</summary>
-            <div className="reading-disclosure-body">{analysis.revision.mathematicalMeaning.split(/\n\s*\n/).map((text, index) => <p key={index}>{text}</p>)}</div>
+            <div className="reading-disclosure-body">
+              {analysis.analysisManuscript?.reasoning && <p>{analysis.analysisManuscript.reasoning}</p>}
+              {analysis.revision?.mathematicalMeaning?.split(/\n\s*\n/).map((text, index) => <p key={index}>{text}</p>)}
+            </div>
           </details>}
       </> : <LoadState request={request} label="핵심 해설을 불러오고 있습니다…" />}
     </section>
