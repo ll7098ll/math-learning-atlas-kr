@@ -1,12 +1,62 @@
-# 초중고 수학 사고 분석과 연결 연구
+<div align="center">
 
-[![Repository checks](https://github.com/ll7098ll/math-learning-atlas-kr/actions/workflows/checks.yml/badge.svg?branch=main)](https://github.com/ll7098ll/math-learning-atlas-kr/actions/workflows/checks.yml)
+![Math Learning Atlas KR Banner](./docs/assets/banner.svg)
 
-[GitHub Pages에서 포털 열기](https://ll7098ll.github.io/math-learning-atlas-kr/) · [GitHub 공개 저장소](https://github.com/ll7098ll/math-learning-atlas-kr) · [자동 검사와 배포 기록](https://github.com/ll7098ll/math-learning-atlas-kr/actions/workflows/checks.yml)
+# Math Learning Atlas KR
 
-교육부 고시 제2022-33호 수학과 교육과정을 바탕으로 **435개 성취기준**의 수학적 의미, 세부 사고, 진단 과제와 학교급 사이의 연결을 탐색하는 연구 자료와 정적 웹 포털입니다.
+**2022 개정 초·중·고 수학 성취기준 435개 사고 구조 분석 및 정적 웹 포털**  
+*Korean 2022 Revised K-12 Mathematics Achievement Standards Atlas & Static Portal*
 
-공식 교육과정 문장, 자체 분석, 문헌에서 뒷받침하는 범위, 실제 검증 결과를 구별합니다. 화살표는 해당 목표·과제의 조건을 나타내며 모든 학생에게 적용되는 필수 학습 순서나 학습 완료 판정은 아닙니다.
+![Python](https://img.shields.io/badge/Python-3.11+-3776AB?style=flat-square&logo=python&logoColor=white) ![Curriculum](https://img.shields.io/badge/Curriculum-2022_개정_435_기준-0F766E?style=flat-square) ![Portal](https://img.shields.io/badge/Portal-Static_Site-2563EB?style=flat-square) [![License: MIT](https://img.shields.io/badge/License-MIT-3B82F6?style=flat-square)](./LICENSE) [![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-3B82F6?style=flat-square&logo=githubpages&logoColor=white)](https://ll7098ll.github.io/math-learning-atlas-kr/)
+
+[🌐 라이브 데모](https://ll7098ll.github.io/math-learning-atlas-kr/) · [✨ 핵심 기능](#-핵심-기능) · [🏗️ 아키텍처 & 흐름](#️-아키텍처-및-워크플로) · [📖 상세 문서](#-상세-안내-및-가이드)
+
+</div>
+
+---
+
+## ✨ 핵심 기능
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./docs/assets/icons/f1.svg" width="32" align="left" hspace="10" alt="초·중·고 435개 성취기준 전수 분석" />
+      <strong>초·중·고 435개 성취기준 전수 분석</strong><br/><br/>
+      초등학교 1학년부터 고등학교 선택과목까지 2022 개정 수학과 성취기준 전체의 사고 목표와 핵심 아이디어를 구조화했습니다.
+    </td>
+    <td width="50%" valign="top">
+      <img src="./docs/assets/icons/f2.svg" width="32" align="left" hspace="10" alt="선수·후속 개념 연결 그래프" />
+      <strong>선수·후속 개념 연결 그래프</strong><br/><br/>
+      단원 간 위계와 개념 전이 경로를 인덱스·데이터셋으로 구축해 교사와 연구자가 학습 결손 지점을 추적할 수 있습니다.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./docs/assets/icons/f3.svg" width="32" align="left" hspace="10" alt="공식 원문 대조 및 무결성 검증" />
+      <strong>공식 원문 대조 및 무결성 검증</strong><br/><br/>
+      공통수학·경제수학 등 원문 이미지 대조표와 자동화된 CI 저장소 검사를 통해 데이터 정확도를 보장합니다.
+    </td>
+    <td width="50%" valign="top">
+      <img src="./docs/assets/icons/f4.svg" width="32" align="left" hspace="10" alt="무설치 정적 웹 포털 자동 배포" />
+      <strong>무설치 정적 웹 포털 자동 배포</strong><br/><br/>
+      GitHub Actions로 빌드·게시되는 인터랙티브 웹 포털에서 성취기준 검색과 가이드 맵 탐색을 즉시 이용할 수 있습니다.
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🏗️ 아키텍처 및 워크플로
+
+<div align="center">
+
+![Math Learning Atlas KR Architecture & Workflow](./docs/assets/architecture.svg)
+
+</div>
+
+---
+
+## 📖 상세 안내 및 가이드
 
 ## 현재 버전 — 2026년 12월 3일
 
