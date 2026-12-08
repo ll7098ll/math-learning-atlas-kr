@@ -9,7 +9,7 @@
 
 ![Python](https://img.shields.io/badge/Python-3.11+-3776AB?style=flat-square&logo=python&logoColor=white) ![Curriculum](https://img.shields.io/badge/Curriculum-2022_개정_435_기준-0F766E?style=flat-square) ![Portal](https://img.shields.io/badge/Portal-Static_Site-2563EB?style=flat-square) [![License: MIT](https://img.shields.io/badge/License-MIT-3B82F6?style=flat-square)](./LICENSE) [![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-3B82F6?style=flat-square&logo=githubpages&logoColor=white)](https://ll7098ll.github.io/math-learning-atlas-kr/)
 
-[🌐 라이브 데모](https://ll7098ll.github.io/math-learning-atlas-kr/) · [✨ 핵심 기능](#-핵심-기능) · [🏗️ 아키텍처 & 흐름](#️-아키텍처-및-워크플로) · [📖 상세 문서](#-상세-안내-및-가이드)
+[🌐 라이브 데모](https://ll7098ll.github.io/math-learning-atlas-kr/) · [✨ 핵심 기능](#-핵심-기능) · [🔄 아키텍처](#-아키텍처-및-워크플로) · [🚀 빠른 시작](#로컬에서-포털-실행) · [📁 프로젝트 구조](#저장소-구조)
 
 </div>
 
@@ -46,7 +46,7 @@
 
 ---
 
-## 🏗️ 아키텍처 및 워크플로
+## 🔄 아키텍처 및 워크플로
 
 <div align="center">
 
@@ -55,8 +55,6 @@
 </div>
 
 ---
-
-## 📖 상세 안내 및 가이드
 
 ## 현재 버전 — 2026년 12월 3일
 
